@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T10:56:47.234Z",
+  "generatedAt": "2026-11-28T18:43:47.886Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -95,10 +95,7 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "PLzntfFgQWI",
-      "title": "LIVE: Crowds watch the Macy’s Thanksgiving Day Parade 2026",
-      "thumbnail": "https://i.ytimg.com/vi/PLzntfFgQWI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
@@ -114,9 +111,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "CQn_jV4_6Vg",
+      "title": "LIVE: ABC News Live - Saturday, November 28",
+      "thumbnail": "https://i.ytimg.com/vi/CQn_jV4_6Vg/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -153,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "CYFymGKS6Eo",
-      "title": "Controlled detonation of German hard coal power plant",
-      "thumbnail": "https://i.ytimg.com/vi/CYFymGKS6Eo/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -258,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-11-28T10:56:47.234Z",
+      "at": "2026-11-28T18:43:47.886Z",
       "checked": 33,
       "errors": 0
     }
