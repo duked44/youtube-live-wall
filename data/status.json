@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:13:25.123Z",
+  "generatedAt": "2026-11-29T16:19:24.750Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -111,9 +111,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "uckBy26QsOw",
+      "title": "LIVE: ABC News Live - Sunday, November 29",
+      "thumbnail": "https://i.ytimg.com/vi/uckBy26QsOw/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -186,9 +186,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "QB5BNdBFujE",
-      "title": "Bloomberg Business News Live",
-      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
+      "videoId": "ISFLe4s81_0",
+      "title": "Holiday Entertainment, Leadership Lessons, Crisis Response  |  Bloomberg This Weekend: Nov 29, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/ISFLe4s81_0/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -255,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-11-29T07:13:25.123Z",
+      "at": "2026-11-29T16:19:24.750Z",
       "checked": 33,
       "errors": 0
     }
