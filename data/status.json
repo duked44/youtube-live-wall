@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:43:47.886Z",
+  "generatedAt": "2026-11-29T00:04:13.149Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -111,9 +111,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "CQn_jV4_6Vg",
-      "title": "LIVE: ABC News Live - Saturday, November 28",
-      "thumbnail": "https://i.ytimg.com/vi/CQn_jV4_6Vg/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -255,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-11-28T18:43:47.886Z",
+      "at": "2026-11-29T00:04:13.149Z",
       "checked": 33,
       "errors": 0
     }
