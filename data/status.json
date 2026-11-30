@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:46:24.007Z",
+  "generatedAt": "2026-11-30T14:36:28.244Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -95,40 +95,46 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "bu_rkz9B0Eo",
+      "title": "WATCH: Former Philippines President Duterte goes on trial at the ICC",
+      "thumbnail": "https://i.ytimg.com/vi/bu_rkz9B0Eo/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "UjKx31gXXUs",
-      "title": "LIVE: Bolivian workers protest against government",
-      "thumbnail": "https://i.ytimg.com/vi/UjKx31gXXUs/hqdefault.jpg"
+      "videoId": "8bYXRewLdFo",
+      "title": "LIVE: UK Prime Minister Burnham questioned by lawmakers",
+      "thumbnail": "https://i.ytimg.com/vi/8bYXRewLdFo/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "uckBy26QsOw",
-      "title": "LIVE: ABC News Live - Sunday, November 29",
-      "thumbnail": "https://i.ytimg.com/vi/uckBy26QsOw/hqdefault.jpg"
+      "videoId": "9uKtbTkWNOQ",
+      "title": "LIVE: ABC News Live - Monday, November 30",
+      "thumbnail": "https://i.ytimg.com/vi/9uKtbTkWNOQ/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "0vNukUbpBbU",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/0vNukUbpBbU/hqdefault.jpg"
+      "videoId": "nbMuqzlWh6o",
+      "title": "LIVE: NBC News NOW - Nov. 30",
+      "thumbnail": "https://i.ytimg.com/vi/nbMuqzlWh6o/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": false
+      "live": true,
+      "videoId": "3fig38huSmc",
+      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/3fig38huSmc/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -150,9 +156,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "PIT4hzCzmWw",
+      "title": "In full | Andy Burnham questioned by Liaison Committee",
+      "thumbnail": "https://i.ytimg.com/vi/PIT4hzCzmWw/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -203,7 +209,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "SSmhWAsvs7s",
+      "title": "LISTEN LIVE: Supreme Court hears cases on Title IX for school employees, asylum seekers’ status",
+      "thumbnail": "https://i.ytimg.com/vi/SSmhWAsvs7s/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -215,16 +224,19 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "MeBeUNzWhE4",
+      "title": "LIVE: Nov. 30— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/MeBeUNzWhE4/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "videoId": "T1IWPtiKAV0",
+      "title": "Andy Burnham defends his government's record at parliamentary liaison committee – watch live",
+      "thumbnail": "https://i.ytimg.com/vi/T1IWPtiKAV0/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -255,7 +267,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-11-30T03:46:24.007Z",
+      "at": "2026-11-30T14:36:28.244Z",
       "checked": 33,
       "errors": 0
     }
