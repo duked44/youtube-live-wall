@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:02:53.725Z",
+  "generatedAt": "2026-12-01T23:44:10.521Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,18 +12,18 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "WVSmKPB-pyc",
-      "title": "LIVE: Transportation Secretary Sean Duffy Testifies Before The Senate After Nationwide Ground Stop",
-      "thumbnail": "https://i.ytimg.com/vi/WVSmKPB-pyc/hqdefault.jpg"
+      "videoId": "l8-o2R2Z3RE",
+      "title": "LIVE: Lawmakers Vote On The Bipartisan American Affordability And Jobs Act On The House Floor",
+      "thumbnail": "https://i.ytimg.com/vi/l8-o2R2Z3RE/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
       "live": true,
-      "videoId": "SqIg5bzUVdU",
-      "title": "FAA Administrator Testifies on New Air Traffic Control",
-      "thumbnail": "https://i.ytimg.com/vi/SqIg5bzUVdU/hqdefault.jpg"
+      "videoId": "DuXTKZtRyPU",
+      "title": "Transportation Secretary Duffy Testifies on Air Traffic Control System",
+      "thumbnail": "https://i.ytimg.com/vi/DuXTKZtRyPU/hqdefault.jpg"
     },
     {
       "id": "foxnews",
@@ -95,40 +95,46 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "FSUjfbO5XGg",
+      "title": "LIVE: Outside closed-door interviews as Nvidia CEO Jensen Huang faces House committees",
+      "thumbnail": "https://i.ytimg.com/vi/FSUjfbO5XGg/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "jDWJLwG9PLE",
+      "title": "LIVE: Fires break out as Hezbollah supporters rally in Beirut",
+      "thumbnail": "https://i.ytimg.com/vi/jDWJLwG9PLE/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "cR9ExaBwbTQ",
+      "title": "LIVE: ABC News Live - Tuesday, December 1",
+      "thumbnail": "https://i.ytimg.com/vi/cR9ExaBwbTQ/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "IFOg9mmWNJ0",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/IFOg9mmWNJ0/hqdefault.jpg"
+      "videoId": "HcrlHjeZl34",
+      "title": "LIVE: NBC News NOW - Dec. 1",
+      "thumbnail": "https://i.ytimg.com/vi/HcrlHjeZl34/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "v7Lzm8KFPS8",
+      "videoId": "cpOoV7JWUV0",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/v7Lzm8KFPS8/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/cpOoV7JWUV0/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -204,21 +210,27 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "GPisnDUW1Yo",
-      "title": "WATCH LIVE: House returns for legislative business after Thanksgiving",
-      "thumbnail": "https://i.ytimg.com/vi/GPisnDUW1Yo/hqdefault.jpg"
+      "videoId": "eOw4q2ztm9I",
+      "title": "PBS News Hour live episode, Dec. 1, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/eOw4q2ztm9I/hqdefault.jpg"
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": false
+      "live": true,
+      "videoId": "KKsZuzADr-A",
+      "title": "Digital preppers are HERE: Why tech workers are preparing for MASSIVE blackouts | Hot Take",
+      "thumbnail": "https://i.ytimg.com/vi/KKsZuzADr-A/hqdefault.jpg"
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "NbbxsHcCgIU",
+      "title": "LIVE: Dec. 1— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/NbbxsHcCgIU/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -258,7 +270,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-01T05:02:53.725Z",
+      "at": "2026-12-01T23:44:10.521Z",
       "checked": 33,
       "errors": 0
     }
