@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:36:28.244Z",
+  "generatedAt": "2026-12-01T05:02:53.725Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -21,9 +21,9 @@
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
       "live": true,
-      "videoId": "KHXsEA4Pg18",
-      "title": "Nvidia CEO Jensen Huang Testifies before U.S. Senate",
-      "thumbnail": "https://i.ytimg.com/vi/KHXsEA4Pg18/hqdefault.jpg"
+      "videoId": "SqIg5bzUVdU",
+      "title": "FAA Administrator Testifies on New Air Traffic Control",
+      "thumbnail": "https://i.ytimg.com/vi/SqIg5bzUVdU/hqdefault.jpg"
     },
     {
       "id": "foxnews",
@@ -95,46 +95,40 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "bu_rkz9B0Eo",
-      "title": "WATCH: Former Philippines President Duterte goes on trial at the ICC",
-      "thumbnail": "https://i.ytimg.com/vi/bu_rkz9B0Eo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "8bYXRewLdFo",
-      "title": "LIVE: UK Prime Minister Burnham questioned by lawmakers",
-      "thumbnail": "https://i.ytimg.com/vi/8bYXRewLdFo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "9uKtbTkWNOQ",
-      "title": "LIVE: ABC News Live - Monday, November 30",
-      "thumbnail": "https://i.ytimg.com/vi/9uKtbTkWNOQ/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "nbMuqzlWh6o",
-      "title": "LIVE: NBC News NOW - Nov. 30",
-      "thumbnail": "https://i.ytimg.com/vi/nbMuqzlWh6o/hqdefault.jpg"
+      "videoId": "IFOg9mmWNJ0",
+      "title": "LIVE: NBC News NOW",
+      "thumbnail": "https://i.ytimg.com/vi/IFOg9mmWNJ0/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "3fig38huSmc",
+      "videoId": "v7Lzm8KFPS8",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/3fig38huSmc/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/v7Lzm8KFPS8/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -156,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "PIT4hzCzmWw",
-      "title": "In full | Andy Burnham questioned by Liaison Committee",
-      "thumbnail": "https://i.ytimg.com/vi/PIT4hzCzmWw/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -210,9 +204,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "SSmhWAsvs7s",
-      "title": "LISTEN LIVE: Supreme Court hears cases on Title IX for school employees, asylum seekers’ status",
-      "thumbnail": "https://i.ytimg.com/vi/SSmhWAsvs7s/hqdefault.jpg"
+      "videoId": "GPisnDUW1Yo",
+      "title": "WATCH LIVE: House returns for legislative business after Thanksgiving",
+      "thumbnail": "https://i.ytimg.com/vi/GPisnDUW1Yo/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -224,19 +218,16 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "MeBeUNzWhE4",
-      "title": "LIVE: Nov. 30— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/MeBeUNzWhE4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "T1IWPtiKAV0",
-      "title": "Andy Burnham defends his government's record at parliamentary liaison committee – watch live",
-      "thumbnail": "https://i.ytimg.com/vi/T1IWPtiKAV0/hqdefault.jpg"
+      "videoId": "0EUeHpg3VdM",
+      "title": "Cop31 plenary continues following repeated delays - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -262,12 +253,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 4,
-      "channelChecks": 132,
+      "runs": 2,
+      "channelChecks": 66,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-11-30T14:36:28.244Z",
+      "at": "2026-12-01T05:02:53.725Z",
       "checked": 33,
       "errors": 0
     }
