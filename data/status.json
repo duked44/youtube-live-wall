@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:44:10.521Z",
+  "generatedAt": "2026-12-02T18:34:06.382Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,18 +12,18 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "l8-o2R2Z3RE",
-      "title": "LIVE: Lawmakers Vote On The Bipartisan American Affordability And Jobs Act On The House Floor",
-      "thumbnail": "https://i.ytimg.com/vi/l8-o2R2Z3RE/hqdefault.jpg"
+      "videoId": "UGq-iaW2CKI",
+      "title": "LIVE: Jensen Huang Testifies Publicly Before The Senate After Shock Nvidia Reinstatement",
+      "thumbnail": "https://i.ytimg.com/vi/UGq-iaW2CKI/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
       "live": true,
-      "videoId": "DuXTKZtRyPU",
-      "title": "Transportation Secretary Duffy Testifies on Air Traffic Control System",
-      "thumbnail": "https://i.ytimg.com/vi/DuXTKZtRyPU/hqdefault.jpg"
+      "videoId": "LwiNPtmpdM4",
+      "title": "Sen. Bernie Sanders Declares AI a National Emergency",
+      "thumbnail": "https://i.ytimg.com/vi/LwiNPtmpdM4/hqdefault.jpg"
     },
     {
       "id": "foxnews",
@@ -95,46 +95,43 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "FSUjfbO5XGg",
-      "title": "LIVE: Outside closed-door interviews as Nvidia CEO Jensen Huang faces House committees",
-      "thumbnail": "https://i.ytimg.com/vi/FSUjfbO5XGg/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "jDWJLwG9PLE",
-      "title": "LIVE: Fires break out as Hezbollah supporters rally in Beirut",
-      "thumbnail": "https://i.ytimg.com/vi/jDWJLwG9PLE/hqdefault.jpg"
+      "videoId": "nDdc_Yih_O0",
+      "title": "LIVE: Reuters NEXT New York",
+      "thumbnail": "https://i.ytimg.com/vi/nDdc_Yih_O0/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "cR9ExaBwbTQ",
-      "title": "LIVE: ABC News Live - Tuesday, December 1",
-      "thumbnail": "https://i.ytimg.com/vi/cR9ExaBwbTQ/hqdefault.jpg"
+      "videoId": "YhjgOZJg9G4",
+      "title": "LIVE: ABC News Live - Wednesday, December 2",
+      "thumbnail": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "HcrlHjeZl34",
-      "title": "LIVE: NBC News NOW - Dec. 1",
-      "thumbnail": "https://i.ytimg.com/vi/HcrlHjeZl34/hqdefault.jpg"
+      "videoId": "nIiGBg8iYog",
+      "title": "LIVE: NBC News NOW - Dec. 2",
+      "thumbnail": "https://i.ytimg.com/vi/nIiGBg8iYog/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "cpOoV7JWUV0",
+      "videoId": "nOGXnVL1Y_w",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/cpOoV7JWUV0/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -156,9 +153,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "LhrKgAat7ag",
+      "title": "America warns Ukraine war could spread alarmingly across the globe | News Hour",
+      "thumbnail": "https://i.ytimg.com/vi/LhrKgAat7ag/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -210,27 +207,24 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "eOw4q2ztm9I",
-      "title": "PBS News Hour live episode, Dec. 1, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/eOw4q2ztm9I/hqdefault.jpg"
+      "videoId": "gaeUUZ1tZx4",
+      "title": "WATCH LIVE: Senate meets to consider judicial nominees",
+      "thumbnail": "https://i.ytimg.com/vi/gaeUUZ1tZx4/hqdefault.jpg"
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": true,
-      "videoId": "KKsZuzADr-A",
-      "title": "Digital preppers are HERE: Why tech workers are preparing for MASSIVE blackouts | Hot Take",
-      "thumbnail": "https://i.ytimg.com/vi/KKsZuzADr-A/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
       "live": true,
-      "videoId": "NbbxsHcCgIU",
-      "title": "LIVE: Dec. 1— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/NbbxsHcCgIU/hqdefault.jpg"
+      "videoId": "Zp6F_8SNm6s",
+      "title": "LIVE: Dec. 2— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/Zp6F_8SNm6s/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -251,7 +245,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "EMB6zd9sqf4",
+      "title": "Carney set to face heat at question period after \"compromise\" in government cybersecurity | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/EMB6zd9sqf4/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -270,7 +267,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-01T23:44:10.521Z",
+      "at": "2026-12-02T18:34:06.382Z",
       "checked": 33,
       "errors": 0
     }
