@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:34:06.382Z",
+  "generatedAt": "2026-12-03T19:57:48.423Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,27 +12,24 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "UGq-iaW2CKI",
-      "title": "LIVE: Jensen Huang Testifies Publicly Before The Senate After Shock Nvidia Reinstatement",
-      "thumbnail": "https://i.ytimg.com/vi/UGq-iaW2CKI/hqdefault.jpg"
+      "videoId": "OM35pLV2AwA",
+      "title": "LIVE: Trump Delivers Remarks At Interior Department Following Jensen Huang’s Senate Testimony",
+      "thumbnail": "https://i.ytimg.com/vi/OM35pLV2AwA/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": true,
-      "videoId": "LwiNPtmpdM4",
-      "title": "Sen. Bernie Sanders Declares AI a National Emergency",
-      "thumbnail": "https://i.ytimg.com/vi/LwiNPtmpdM4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "foxnews",
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "_btLKMR4CZQ",
+      "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
+      "thumbnail": "https://i.ytimg.com/vi/_btLKMR4CZQ/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -102,36 +99,36 @@
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "nDdc_Yih_O0",
-      "title": "LIVE: Reuters NEXT New York",
-      "thumbnail": "https://i.ytimg.com/vi/nDdc_Yih_O0/hqdefault.jpg"
+      "videoId": "1_Wgo9Ghdqg",
+      "title": "LIVE: Nvidia shares fluctuate as CEO Huang testifies before Senate",
+      "thumbnail": "https://i.ytimg.com/vi/1_Wgo9Ghdqg/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "YhjgOZJg9G4",
-      "title": "LIVE: ABC News Live - Wednesday, December 2",
-      "thumbnail": "https://i.ytimg.com/vi/YhjgOZJg9G4/hqdefault.jpg"
+      "videoId": "hv0N0zA8UB8",
+      "title": "President Trump delivers remarks at Department of the Interior",
+      "thumbnail": "https://i.ytimg.com/vi/hv0N0zA8UB8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "nIiGBg8iYog",
-      "title": "LIVE: NBC News NOW - Dec. 2",
-      "thumbnail": "https://i.ytimg.com/vi/nIiGBg8iYog/hqdefault.jpg"
+      "videoId": "GMoOLJH3wIw",
+      "title": "LIVE: Trump delivers remarks at Interior Department | NBC News",
+      "thumbnail": "https://i.ytimg.com/vi/GMoOLJH3wIw/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "nOGXnVL1Y_w",
+      "videoId": "Q4rw5HT71nQ",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/nOGXnVL1Y_w/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/Q4rw5HT71nQ/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -146,16 +143,19 @@
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": false
+      "live": true,
+      "videoId": "37zth_CuKEQ",
+      "title": "LIVE: Trump speaks after Huang GRILLED by Congress",
+      "thumbnail": "https://i.ytimg.com/vi/37zth_CuKEQ/hqdefault.jpg"
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "LhrKgAat7ag",
-      "title": "America warns Ukraine war could spread alarmingly across the globe | News Hour",
-      "thumbnail": "https://i.ytimg.com/vi/LhrKgAat7ag/hqdefault.jpg"
+      "videoId": "nlCNDwv5soE",
+      "title": "Sir David Jason breaks silence to reject allegations calling him a sexual predator | The UK Tonight",
+      "thumbnail": "https://i.ytimg.com/vi/nlCNDwv5soE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -207,9 +207,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "gaeUUZ1tZx4",
-      "title": "WATCH LIVE: Senate meets to consider judicial nominees",
-      "thumbnail": "https://i.ytimg.com/vi/gaeUUZ1tZx4/hqdefault.jpg"
+      "videoId": "6PsgzUJxIgU",
+      "title": "WATCH LIVE: Trump signs energy and infrastructure permitting reform bill at Interior Department",
+      "thumbnail": "https://i.ytimg.com/vi/6PsgzUJxIgU/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -222,9 +222,9 @@
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
       "live": true,
-      "videoId": "Zp6F_8SNm6s",
-      "title": "LIVE: Dec. 2— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/Zp6F_8SNm6s/hqdefault.jpg"
+      "videoId": "QJrLZZqBTWE",
+      "title": "LIVE: Dec.. 3— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/QJrLZZqBTWE/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -245,10 +245,7 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": true,
-      "videoId": "EMB6zd9sqf4",
-      "title": "Carney set to face heat at question period after \"compromise\" in government cybersecurity | LIVE",
-      "thumbnail": "https://i.ytimg.com/vi/EMB6zd9sqf4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cna",
@@ -262,12 +259,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 2,
-      "channelChecks": 66,
+      "runs": 1,
+      "channelChecks": 33,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-02T18:34:06.382Z",
+      "at": "2026-12-03T19:57:48.423Z",
       "checked": 33,
       "errors": 0
     }
