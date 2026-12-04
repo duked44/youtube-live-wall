@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:57:48.423Z",
+  "generatedAt": "2026-12-04T10:11:40.068Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,10 +11,7 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": true,
-      "videoId": "OM35pLV2AwA",
-      "title": "LIVE: Trump Delivers Remarks At Interior Department Following Jensen Huang’s Senate Testimony",
-      "thumbnail": "https://i.ytimg.com/vi/OM35pLV2AwA/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cspan",
@@ -27,9 +24,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "_btLKMR4CZQ",
-      "title": "WATCH LIVE: Trump signs legislation at the Department of the Interior",
-      "thumbnail": "https://i.ytimg.com/vi/_btLKMR4CZQ/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -92,43 +89,46 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "pKetijqCor0",
+      "title": "LIVE: Philippines Vice President Sara Duterte testifies at her impeachment trial",
+      "thumbnail": "https://i.ytimg.com/vi/pKetijqCor0/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "1_Wgo9Ghdqg",
-      "title": "LIVE: Nvidia shares fluctuate as CEO Huang testifies before Senate",
-      "thumbnail": "https://i.ytimg.com/vi/1_Wgo9Ghdqg/hqdefault.jpg"
+      "videoId": "iUS7WWEYAOc",
+      "title": "LIVE: OECD updates its global economic outlook",
+      "thumbnail": "https://i.ytimg.com/vi/iUS7WWEYAOc/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "hv0N0zA8UB8",
-      "title": "President Trump delivers remarks at Department of the Interior",
-      "thumbnail": "https://i.ytimg.com/vi/hv0N0zA8UB8/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "GMoOLJH3wIw",
-      "title": "LIVE: Trump delivers remarks at Interior Department | NBC News",
-      "thumbnail": "https://i.ytimg.com/vi/GMoOLJH3wIw/hqdefault.jpg"
+      "videoId": "LsoZFvGNIfc",
+      "title": "LIVE: NBC News NOW",
+      "thumbnail": "https://i.ytimg.com/vi/LsoZFvGNIfc/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "Q4rw5HT71nQ",
+      "videoId": "I2KrEqsc4Y4",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/Q4rw5HT71nQ/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/I2KrEqsc4Y4/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -143,19 +143,16 @@
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": true,
-      "videoId": "37zth_CuKEQ",
-      "title": "LIVE: Trump speaks after Huang GRILLED by Congress",
-      "thumbnail": "https://i.ytimg.com/vi/37zth_CuKEQ/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "nlCNDwv5soE",
-      "title": "Sir David Jason breaks silence to reject allegations calling him a sexual predator | The UK Tonight",
-      "thumbnail": "https://i.ytimg.com/vi/nlCNDwv5soE/hqdefault.jpg"
+      "videoId": "s7RUmze_OKk",
+      "title": "Miliband attends meeting on Russia's 'shadow fleet'",
+      "thumbnail": "https://i.ytimg.com/vi/s7RUmze_OKk/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -207,9 +204,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "6PsgzUJxIgU",
-      "title": "WATCH LIVE: Trump signs energy and infrastructure permitting reform bill at Interior Department",
-      "thumbnail": "https://i.ytimg.com/vi/6PsgzUJxIgU/hqdefault.jpg"
+      "videoId": "QZFDZ1fJeU8",
+      "title": "WATCH LIVE: Senate convenes as Jensen Huang testifies in committee",
+      "thumbnail": "https://i.ytimg.com/vi/QZFDZ1fJeU8/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -221,19 +218,16 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "QJrLZZqBTWE",
-      "title": "LIVE: Dec.. 3— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/QJrLZZqBTWE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "videoId": "w9jxBsvOBr8",
+      "title": "OECD updates its global economic outlook – watch live",
+      "thumbnail": "https://i.ytimg.com/vi/w9jxBsvOBr8/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -259,12 +253,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 1,
-      "channelChecks": 33,
+      "runs": 2,
+      "channelChecks": 66,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-03T19:57:48.423Z",
+      "at": "2026-12-04T10:11:40.068Z",
       "checked": 33,
       "errors": 0
     }
