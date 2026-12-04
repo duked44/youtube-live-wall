@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:11:40.068Z",
+  "generatedAt": "2026-12-04T19:06:56.937Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,13 +11,19 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": false
+      "live": true,
+      "videoId": "_Rljc8yqb2k",
+      "title": "President Trump Attends TSMC Arizona Corps. Groundbreaking Ceremony After Jensen Huang Testimony",
+      "thumbnail": "https://i.ytimg.com/vi/_Rljc8yqb2k/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": false
+      "live": true,
+      "videoId": "awIWGTspA4E",
+      "title": "President Trump Keynote Address at Reagan National Defense Forum",
+      "thumbnail": "https://i.ytimg.com/vi/awIWGTspA4E/hqdefault.jpg"
     },
     {
       "id": "foxnews",
@@ -90,45 +96,45 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "pKetijqCor0",
-      "title": "LIVE: Philippines Vice President Sara Duterte testifies at her impeachment trial",
-      "thumbnail": "https://i.ytimg.com/vi/pKetijqCor0/hqdefault.jpg"
+      "videoId": "1wjlJqF8XK0",
+      "title": "LIVE: Trump speaks at the inauguration of a new TSMC chip plant in Phoenix",
+      "thumbnail": "https://i.ytimg.com/vi/1wjlJqF8XK0/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "iUS7WWEYAOc",
-      "title": "LIVE: OECD updates its global economic outlook",
-      "thumbnail": "https://i.ytimg.com/vi/iUS7WWEYAOc/hqdefault.jpg"
+      "videoId": "qIIofthI4A4",
+      "title": "LIVE: President Trump visits Taiwanese chip giant TSMC's Phoenix campus",
+      "thumbnail": "https://i.ytimg.com/vi/qIIofthI4A4/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "HwP2-POHeq8",
+      "title": "LIVE: ABC News Live - Friday, December 4",
+      "thumbnail": "https://i.ytimg.com/vi/HwP2-POHeq8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "LsoZFvGNIfc",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/LsoZFvGNIfc/hqdefault.jpg"
+      "videoId": "JwHITG2ovhQ",
+      "title": "LIVE: NBC News NOW - Dec. 4",
+      "thumbnail": "https://i.ytimg.com/vi/JwHITG2ovhQ/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "I2KrEqsc4Y4",
+      "videoId": "i-CxHWy-Plc",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/I2KrEqsc4Y4/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/i-CxHWy-Plc/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -143,16 +149,19 @@
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": false
+      "live": true,
+      "videoId": "lQK0lmxIZO0",
+      "title": "LIVE: Trump attends groundbreaking for computer chip factory amid Nvidia fallout",
+      "thumbnail": "https://i.ytimg.com/vi/lQK0lmxIZO0/hqdefault.jpg"
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "s7RUmze_OKk",
-      "title": "Miliband attends meeting on Russia's 'shadow fleet'",
-      "thumbnail": "https://i.ytimg.com/vi/s7RUmze_OKk/hqdefault.jpg"
+      "videoId": "YndfVGUR6pQ",
+      "title": "President Trump opens expansion of Taiwan AI chip plant in Arizona",
+      "thumbnail": "https://i.ytimg.com/vi/YndfVGUR6pQ/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -204,9 +213,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "QZFDZ1fJeU8",
-      "title": "WATCH LIVE: Senate convenes as Jensen Huang testifies in committee",
-      "thumbnail": "https://i.ytimg.com/vi/QZFDZ1fJeU8/hqdefault.jpg"
+      "videoId": "yAjMUYpF3aA",
+      "title": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+      "thumbnail": "https://i.ytimg.com/vi/yAjMUYpF3aA/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -218,16 +227,19 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "0ZxU1pP-3vU",
+      "title": "LIVE: Dec. 4— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/0ZxU1pP-3vU/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "w9jxBsvOBr8",
-      "title": "OECD updates its global economic outlook – watch live",
-      "thumbnail": "https://i.ytimg.com/vi/w9jxBsvOBr8/hqdefault.jpg"
+      "videoId": "0EUeHpg3VdM",
+      "title": "Cop31 plenary continues following repeated delays - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -239,7 +251,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "Sz9Rq4naFDk",
+      "title": "Minister LeBlanc provides update on removing internal trade barriers for Canada | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/Sz9Rq4naFDk/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -253,12 +268,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 2,
-      "channelChecks": 66,
+      "runs": 3,
+      "channelChecks": 99,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-04T10:11:40.068Z",
+      "at": "2026-12-04T19:06:56.937Z",
       "checked": 33,
       "errors": 0
     }
