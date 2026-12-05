@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:51:51.984Z",
+  "generatedAt": "2026-12-05T18:32:08.675Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -89,22 +89,28 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "5ucfI-3Rj4c",
+      "title": "LIVE: Protests ahead of Fort Hood execution",
+      "thumbnail": "https://i.ytimg.com/vi/5ucfI-3Rj4c/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "H9oaOXFIFfo",
+      "title": "LIVE: Demonstrators gather outside Fort Hood ahead of firing squad execution",
+      "thumbnail": "https://i.ytimg.com/vi/H9oaOXFIFfo/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "-RAemiOkNh4",
+      "title": "LIVE: ABC News Live - Saturday, December 5",
+      "thumbnail": "https://i.ytimg.com/vi/-RAemiOkNh4/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -144,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "gzVhgrJebb4",
-      "title": "Mornings with Jones and Melbourne | Saturday 5 December 2026",
-      "thumbnail": "https://i.ytimg.com/vi/gzVhgrJebb4/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -252,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-05T09:51:51.984Z",
+      "at": "2026-12-05T18:32:08.675Z",
       "checked": 33,
       "errors": 0
     }
