@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-05T01:46:06.091Z",
+  "generatedAt": "2026-12-05T09:51:51.984Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "z1ZaQSCFMr4",
-      "title": "Bitcoin Crash, F-16 Shot Down near Iran, San Antonio ICE Shooting - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/z1ZaQSCFMr4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
@@ -105,9 +102,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "HwP2-POHeq8",
-      "title": "LIVE: ABC News Live - Friday, December 4",
-      "thumbnail": "https://i.ytimg.com/vi/HwP2-POHeq8/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -147,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "gzVhgrJebb4",
+      "title": "Mornings with Jones and Melbourne | Saturday 5 December 2026",
+      "thumbnail": "https://i.ytimg.com/vi/gzVhgrJebb4/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -250,12 +247,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 3,
-      "channelChecks": 99,
+      "runs": 4,
+      "channelChecks": 132,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-05T01:46:06.091Z",
+      "at": "2026-12-05T09:51:51.984Z",
       "checked": 33,
       "errors": 0
     }
