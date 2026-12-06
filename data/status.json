@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:32:08.675Z",
+  "generatedAt": "2026-12-06T00:31:17.142Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -89,28 +89,22 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "5ucfI-3Rj4c",
-      "title": "LIVE: Protests ahead of Fort Hood execution",
-      "thumbnail": "https://i.ytimg.com/vi/5ucfI-3Rj4c/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "H9oaOXFIFfo",
-      "title": "LIVE: Demonstrators gather outside Fort Hood ahead of firing squad execution",
-      "thumbnail": "https://i.ytimg.com/vi/H9oaOXFIFfo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "-RAemiOkNh4",
-      "title": "LIVE: ABC News Live - Saturday, December 5",
-      "thumbnail": "https://i.ytimg.com/vi/-RAemiOkNh4/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -126,9 +120,9 @@
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "i-CxHWy-Plc",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/i-CxHWy-Plc/hqdefault.jpg"
+      "videoId": "C-fQFuaWcpA",
+      "title": "Watch Live: 2027 Golden Globes nominations",
+      "thumbnail": "https://i.ytimg.com/vi/C-fQFuaWcpA/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -150,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "zfclEl6Ri_0",
+      "title": "The Wrap | Saturday 5 December",
+      "thumbnail": "https://i.ytimg.com/vi/zfclEl6Ri_0/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -258,7 +252,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-05T18:32:08.675Z",
+      "at": "2026-12-06T00:31:17.142Z",
       "checked": 33,
       "errors": 0
     }
