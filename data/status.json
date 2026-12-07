@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:15:49.862Z",
+  "generatedAt": "2026-12-07T04:20:48.298Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,7 +11,10 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": false
+      "live": true,
+      "videoId": "Rq1lbNSlZsI",
+      "title": "LIVE: Ruby Franke And Jodi Hildebrandt Attend Parole Hearings In Utah",
+      "thumbnail": "https://i.ytimg.com/vi/Rq1lbNSlZsI/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -89,7 +92,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "kY4P2HQA89E",
+      "title": "LIVE: China's Zhuhai Airshow 2026 begins",
+      "thumbnail": "https://i.ytimg.com/vi/kY4P2HQA89E/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -252,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-06T23:15:49.862Z",
+      "at": "2026-12-07T04:20:48.298Z",
       "checked": 33,
       "errors": 0
     }
