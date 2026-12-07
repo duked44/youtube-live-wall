@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T04:20:48.298Z",
+  "generatedAt": "2026-12-07T15:52:38.987Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -27,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "t8s5x6SUSEg",
+      "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC",
+      "thumbnail": "https://i.ytimg.com/vi/t8s5x6SUSEg/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -93,42 +93,45 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "kY4P2HQA89E",
-      "title": "LIVE: China's Zhuhai Airshow 2026 begins",
-      "thumbnail": "https://i.ytimg.com/vi/kY4P2HQA89E/hqdefault.jpg"
+      "videoId": "Eq6-xC9xm2c",
+      "title": "LIVE: Canadian poet Anne Carson delivers her Nobel lecture",
+      "thumbnail": "https://i.ytimg.com/vi/Eq6-xC9xm2c/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "OkPX-jBoGb8",
+      "title": "LIVE: SpaceX Falcon 9 rocket launch",
+      "thumbnail": "https://i.ytimg.com/vi/OkPX-jBoGb8/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "FNqSrHPhWJA",
+      "title": "LIVE: ABC News Live - Monday, December 7",
+      "thumbnail": "https://i.ytimg.com/vi/FNqSrHPhWJA/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "E48uso20cKU",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/E48uso20cKU/hqdefault.jpg"
+      "videoId": "ll2lWs-HnVc",
+      "title": "LIVE: Supreme Court hears case of parental rights dispute over laws for transgender runaways",
+      "thumbnail": "https://i.ytimg.com/vi/ll2lWs-HnVc/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "C-fQFuaWcpA",
-      "title": "Watch Live: 2027 Golden Globes nominations",
-      "thumbnail": "https://i.ytimg.com/vi/C-fQFuaWcpA/hqdefault.jpg"
+      "videoId": "V-oL7XfE8Zw",
+      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/V-oL7XfE8Zw/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -218,7 +221,10 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "orDers7Tpd8",
+      "title": "LIVE: Dec. 7— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/orDers7Tpd8/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -258,7 +264,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-07T04:20:48.298Z",
+      "at": "2026-12-07T15:52:38.987Z",
       "checked": 33,
       "errors": 0
     }
