@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:52:38.987Z",
+  "generatedAt": "2026-12-08T04:45:44.154Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,24 +12,27 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "Rq1lbNSlZsI",
-      "title": "LIVE: Ruby Franke And Jodi Hildebrandt Attend Parole Hearings In Utah",
-      "thumbnail": "https://i.ytimg.com/vi/Rq1lbNSlZsI/hqdefault.jpg"
+      "videoId": "P-f6KfdF_5o",
+      "title": "LIVE: Supreme Court Considers Whether States Can Require Proof Of Citizenship To Register To Vote",
+      "thumbnail": "https://i.ytimg.com/vi/P-f6KfdF_5o/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": false
+      "live": true,
+      "videoId": "q4ap8bpRZfE",
+      "title": "Supreme Court Oral Argument on Proof-of-Citizenship Voting Requirements & Voter Roll Removals",
+      "thumbnail": "https://i.ytimg.com/vi/q4ap8bpRZfE/hqdefault.jpg"
     },
     {
       "id": "foxnews",
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "t8s5x6SUSEg",
-      "title": "WATCH LIVE: 85th Pearl Harbor remembrance ceremony from Washington, DC",
-      "thumbnail": "https://i.ytimg.com/vi/t8s5x6SUSEg/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -92,46 +95,40 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "Eq6-xC9xm2c",
-      "title": "LIVE: Canadian poet Anne Carson delivers her Nobel lecture",
-      "thumbnail": "https://i.ytimg.com/vi/Eq6-xC9xm2c/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "OkPX-jBoGb8",
-      "title": "LIVE: SpaceX Falcon 9 rocket launch",
-      "thumbnail": "https://i.ytimg.com/vi/OkPX-jBoGb8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "FNqSrHPhWJA",
-      "title": "LIVE: ABC News Live - Monday, December 7",
-      "thumbnail": "https://i.ytimg.com/vi/FNqSrHPhWJA/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "ll2lWs-HnVc",
-      "title": "LIVE: Supreme Court hears case of parental rights dispute over laws for transgender runaways",
-      "thumbnail": "https://i.ytimg.com/vi/ll2lWs-HnVc/hqdefault.jpg"
+      "videoId": "l4YcgWusdwk",
+      "title": "LIVE: NBC News NOW",
+      "thumbnail": "https://i.ytimg.com/vi/l4YcgWusdwk/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "V-oL7XfE8Zw",
+      "videoId": "70YWHdZlO7I",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/V-oL7XfE8Zw/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/70YWHdZlO7I/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -153,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "AI-_5-9_pdU",
+      "title": "MPs clash over Andy Burnham's Brexit reset bill | The Wrap with Anna Botting",
+      "thumbnail": "https://i.ytimg.com/vi/AI-_5-9_pdU/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -207,9 +204,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "ljLW6FGjdh8",
-      "title": "LISTEN LIVE: Supreme Court considers parental rights to challenge gender-affirming care for minors",
-      "thumbnail": "https://i.ytimg.com/vi/ljLW6FGjdh8/hqdefault.jpg"
+      "videoId": "5YRRcVCxEEo",
+      "title": "LISTEN LIVE: Supreme Court considers legality of Arizona’s proof-of-citizenship law for voters",
+      "thumbnail": "https://i.ytimg.com/vi/5YRRcVCxEEo/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -221,10 +218,7 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "orDers7Tpd8",
-      "title": "LIVE: Dec. 7— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/orDers7Tpd8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -259,12 +253,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 4,
-      "channelChecks": 132,
+      "runs": 2,
+      "channelChecks": 66,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-07T15:52:38.987Z",
+      "at": "2026-12-08T04:45:44.154Z",
       "checked": 33,
       "errors": 0
     }
