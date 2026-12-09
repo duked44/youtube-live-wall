@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:00:42.691Z",
+  "generatedAt": "2026-12-09T01:47:20.807Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,18 +12,15 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "P-f6KfdF_5o",
-      "title": "LIVE: Supreme Court Considers Whether States Can Require Proof Of Citizenship To Register To Vote",
-      "thumbnail": "https://i.ytimg.com/vi/P-f6KfdF_5o/hqdefault.jpg"
+      "videoId": "4Ai37h3vUp8",
+      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
+      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": true,
-      "videoId": "q4ap8bpRZfE",
-      "title": "Supreme Court Oral Argument on Proof-of-Citizenship Voting Requirements & Voter Roll Removals",
-      "thumbnail": "https://i.ytimg.com/vi/q4ap8bpRZfE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "foxnews",
@@ -51,9 +48,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "W8nWXypRwAQ",
-      "title": "UK U16s social media ban - your questions answered | BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/W8nWXypRwAQ/hqdefault.jpg"
+      "videoId": "-NabWfv-VdA",
+      "title": "Watch BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -95,19 +92,16 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "ajEaCLTU0bA",
-      "title": "LIVE: Supreme Court weighs proof-of-citizenship rules for Arizona voter registration",
-      "thumbnail": "https://i.ytimg.com/vi/ajEaCLTU0bA/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "WKxE3ohEk8s",
-      "title": "LIVE: UK culture minister delivers statement on social media ban",
-      "thumbnail": "https://i.ytimg.com/vi/WKxE3ohEk8s/hqdefault.jpg"
+      "videoId": "l33eFG7YDQM",
+      "title": "LIVE: Officials give an update on cartel drug-trafficking probe",
+      "thumbnail": "https://i.ytimg.com/vi/l33eFG7YDQM/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -123,18 +117,18 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "Ptyp1zBPPWk",
-      "title": "LIVE: Supreme Court hears case over states requiring proof of citizenship to register to vote",
-      "thumbnail": "https://i.ytimg.com/vi/Ptyp1zBPPWk/hqdefault.jpg"
+      "videoId": "4badlWVugoY",
+      "title": "LIVE: NBC News NOW - Dec. 8",
+      "thumbnail": "https://i.ytimg.com/vi/4badlWVugoY/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "ep_R2F9KSvg",
+      "videoId": "cKcPzUlBzvw",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/ep_R2F9KSvg/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/cKcPzUlBzvw/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -210,9 +204,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "jWZUdEQvB_E",
-      "title": "WATCH LIVE: Democratic lawmakers rally outside Supreme Court arguments on voter ID in Arizona",
-      "thumbnail": "https://i.ytimg.com/vi/jWZUdEQvB_E/hqdefault.jpg"
+      "videoId": "_e0C-o6fLLA",
+      "title": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
+      "thumbnail": "https://i.ytimg.com/vi/_e0C-o6fLLA/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -224,19 +218,16 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "nyjF5xlOIzg",
-      "title": "LIVE: Dec. 8— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/nyjF5xlOIzg/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "_hTDPVAqa4o",
-      "title": "Lisa Nandy gives statement in parliament about social media ban – watch live",
-      "thumbnail": "https://i.ytimg.com/vi/_hTDPVAqa4o/hqdefault.jpg"
+      "videoId": "0EUeHpg3VdM",
+      "title": "Cop31 plenary continues following repeated delays - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -262,12 +253,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 2,
-      "channelChecks": 66,
+      "runs": 3,
+      "channelChecks": 99,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-08T16:00:42.691Z",
+      "at": "2026-12-09T01:47:20.807Z",
       "checked": 33,
       "errors": 0
     }
