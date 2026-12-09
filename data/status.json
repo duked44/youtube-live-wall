@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:47:20.807Z",
+  "generatedAt": "2026-12-09T13:45:00.769Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -92,7 +92,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "drn3pAAfXbo",
+      "title": "LIVE: Supreme Court weighs deportations of people to countries other than their own",
+      "thumbnail": "https://i.ytimg.com/vi/drn3pAAfXbo/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -108,27 +111,27 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "kn8kmN4JITM",
-      "title": "LIVE: ABC News Live - Tuesday, December 8",
-      "thumbnail": "https://i.ytimg.com/vi/kn8kmN4JITM/hqdefault.jpg"
+      "videoId": "x3fr6D3CbFA",
+      "title": "LIVE: ABC News Live - Wednesday, December 9",
+      "thumbnail": "https://i.ytimg.com/vi/x3fr6D3CbFA/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "4badlWVugoY",
-      "title": "LIVE: NBC News NOW - Dec. 8",
-      "thumbnail": "https://i.ytimg.com/vi/4badlWVugoY/hqdefault.jpg"
+      "videoId": "RP4vFAkGZTU",
+      "title": "LIVE: NBC News NOW - Dec. 9",
+      "thumbnail": "https://i.ytimg.com/vi/RP4vFAkGZTU/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "cKcPzUlBzvw",
+      "videoId": "u3SSXSGfZLg",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/cKcPzUlBzvw/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/u3SSXSGfZLg/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -168,9 +171,9 @@
       "name": "DW News",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
       "live": true,
-      "videoId": "LuKwFajn37U",
-      "title": "DW News livestream | Headline news from around the world",
-      "thumbnail": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg"
+      "videoId": "xE8-Icf8H0k",
+      "title": "Live: Merz faces questions in parliament after far-right victory | DW News",
+      "thumbnail": "https://i.ytimg.com/vi/xE8-Icf8H0k/hqdefault.jpg"
     },
     {
       "id": "france24-en",
@@ -218,7 +221,10 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "f27TUw0oWkU",
+      "title": "LIVE: Dec. 9— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/f27TUw0oWkU/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -258,7 +264,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-09T01:47:20.807Z",
+      "at": "2026-12-09T13:45:00.769Z",
       "checked": 33,
       "errors": 0
     }
