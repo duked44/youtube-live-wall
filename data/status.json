@@ -1,32 +1,26 @@
 {
-  "generatedAt": "2026-12-10T20:17:46.053Z",
+  "generatedAt": "2026-12-11T10:24:48.885Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "8Stmqwc3viI",
-      "title": "Israel’s Parliament (Knesset) Votes on New Government - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/8Stmqwc3viI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "BcSld19NbhM",
-      "title": "LIVE: House Democratic Leaders Hold Press Conference As Government Shutdown Looms",
-      "thumbnail": "https://i.ytimg.com/vi/BcSld19NbhM/hqdefault.jpg"
+      "videoId": "4Ai37h3vUp8",
+      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
+      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": true,
-      "videoId": "39Zy-2ybsaw",
-      "title": "Fed Chair News Conference",
-      "thumbnail": "https://i.ytimg.com/vi/39Zy-2ybsaw/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "foxnews",
@@ -98,46 +92,40 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "UAcqi3IQd40",
-      "title": "LIVE: Outside Nvidia CEO Jensen Huang’s closed-door House Intelligence Committee hearing",
-      "thumbnail": "https://i.ytimg.com/vi/UAcqi3IQd40/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "Pm6YZYmInUo",
-      "title": "LIVE: Hezbollah supporters protest near Beirut's Government Palace",
-      "thumbnail": "https://i.ytimg.com/vi/Pm6YZYmInUo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "gvb2Skfgt70",
-      "title": "LIVE: ABC News Live - Thursday, December 10",
-      "thumbnail": "https://i.ytimg.com/vi/gvb2Skfgt70/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "D2Dur_SJJfE",
-      "title": "LIVE: NBC News NOW - Dec. 10",
-      "thumbnail": "https://i.ytimg.com/vi/D2Dur_SJJfE/hqdefault.jpg"
+      "videoId": "unq2Ru7QiPw",
+      "title": "LIVE: NBC News NOW",
+      "thumbnail": "https://i.ytimg.com/vi/unq2Ru7QiPw/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "52AopC7KVIM",
+      "videoId": "SezkeBF1Pd8",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/52AopC7KVIM/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/SezkeBF1Pd8/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -152,19 +140,16 @@
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": true,
-      "videoId": "jPxDUsKFRuk",
-      "title": "LIVE: Stock market PLUNGES on A.I. and interest rate concerns",
-      "thumbnail": "https://i.ytimg.com/vi/jPxDUsKFRuk/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "EA_UjdVjn6g",
-      "title": "Tributes pour in after Eamonn Holmes' death | The UK Tonight with Sarah-Jane Mee",
-      "thumbnail": "https://i.ytimg.com/vi/EA_UjdVjn6g/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -215,28 +200,19 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "EJNDfAGB2qo",
-      "title": "WATCH LIVE: Senate considers House-passed funding bill to avert shutdown",
-      "thumbnail": "https://i.ytimg.com/vi/EJNDfAGB2qo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": true,
-      "videoId": "dCT3XLUpmHE",
-      "title": "Rubio 2028: Will Marco Rubio run for president? | Prove It! with Batya Ungar-Sargon",
-      "thumbnail": "https://i.ytimg.com/vi/dCT3XLUpmHE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "WPUPTIYh1C0",
-      "title": "LIVE: Dec. 10— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/WPUPTIYh1C0/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -257,10 +233,7 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": true,
-      "videoId": "2Te_yw-K99s",
-      "title": "Minister Champagne set to hold a press briefing after meeting provincial finance ministers | LIVE",
-      "thumbnail": "https://i.ytimg.com/vi/2Te_yw-K99s/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cna",
@@ -279,7 +252,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-10T20:17:46.053Z",
+      "at": "2026-12-11T10:24:48.885Z",
       "checked": 33,
       "errors": 0
     }
