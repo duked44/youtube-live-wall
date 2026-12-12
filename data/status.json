@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:24:48.885Z",
+  "generatedAt": "2026-12-12T03:36:40.233Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,15 +12,18 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "4Ai37h3vUp8",
-      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
-      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
+      "videoId": "3lsCfPRX1ko",
+      "title": "LIVE: Senate Votes On Government Funding Bill As Deadline Closes In",
+      "thumbnail": "https://i.ytimg.com/vi/3lsCfPRX1ko/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": false
+      "live": true,
+      "videoId": "hKG-08KsSAE",
+      "title": "Commerce Secretary Howard Lutnick testifies before Senate",
+      "thumbnail": "https://i.ytimg.com/vi/hKG-08KsSAE/hqdefault.jpg"
     },
     {
       "id": "foxnews",
@@ -98,34 +101,37 @@
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "cpeOHyCVz44",
+      "title": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+      "thumbnail": "https://i.ytimg.com/vi/cpeOHyCVz44/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "6OZeM4j3_So",
+      "title": "LIVE: ABC News Live - Friday, December 11",
+      "thumbnail": "https://i.ytimg.com/vi/6OZeM4j3_So/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "unq2Ru7QiPw",
+      "videoId": "_JtO0FyJJE8",
       "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/unq2Ru7QiPw/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/_JtO0FyJJE8/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "SezkeBF1Pd8",
+      "videoId": "MzCMYABHGss",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/SezkeBF1Pd8/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/MzCMYABHGss/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -200,7 +206,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "2v8icom3aeE",
+      "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+      "thumbnail": "https://i.ytimg.com/vi/2v8icom3aeE/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -252,7 +261,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-11T10:24:48.885Z",
+      "at": "2026-12-12T03:36:40.233Z",
       "checked": 33,
       "errors": 0
     }
