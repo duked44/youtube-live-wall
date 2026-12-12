@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:36:40.233Z",
+  "generatedAt": "2026-12-12T18:57:39.111Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,28 +11,19 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": true,
-      "videoId": "3lsCfPRX1ko",
-      "title": "LIVE: Senate Votes On Government Funding Bill As Deadline Closes In",
-      "thumbnail": "https://i.ytimg.com/vi/3lsCfPRX1ko/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": true,
-      "videoId": "hKG-08KsSAE",
-      "title": "Commerce Secretary Howard Lutnick testifies before Senate",
-      "thumbnail": "https://i.ytimg.com/vi/hKG-08KsSAE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "foxnews",
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
-      "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "nypost",
@@ -50,10 +41,7 @@
       "id": "bbcnews",
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
-      "live": true,
-      "videoId": "-NabWfv-VdA",
-      "title": "Watch BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "dailywire",
@@ -101,46 +89,31 @@
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "cpeOHyCVz44",
-      "title": "LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
-      "thumbnail": "https://i.ytimg.com/vi/cpeOHyCVz44/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "live": true,
-      "videoId": "6OZeM4j3_So",
-      "title": "LIVE: ABC News Live - Friday, December 11",
-      "thumbnail": "https://i.ytimg.com/vi/6OZeM4j3_So/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "live": true,
-      "videoId": "_JtO0FyJJE8",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/_JtO0FyJJE8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": true,
-      "videoId": "MzCMYABHGss",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/MzCMYABHGss/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
-      "live": true,
-      "videoId": "yD2DZt0lq24",
-      "title": "Stream the best of CNN Originals 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "msnow",
@@ -161,55 +134,37 @@
       "id": "aljazeeraenglish",
       "name": "Al Jazeera English",
       "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "live": true,
-      "videoId": "gCNeDWCI0vo",
-      "title": "🔴 Al Jazeera English | Live",
-      "thumbnail": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "dwnews",
       "name": "DW News",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
-      "live": true,
-      "videoId": "LuKwFajn37U",
-      "title": "DW News livestream | Headline news from around the world",
-      "thumbnail": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "france24-en",
       "name": "FRANCE 24 English",
       "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "live": true,
-      "videoId": "HvZt-nh9sGg",
-      "title": "FRANCE 24 English – LIVE – International Breaking News & Top stories - 24/7 stream",
-      "thumbnail": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "bloomberg-tv",
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "live": true,
-      "videoId": "QB5BNdBFujE",
-      "title": "Bloomberg Business News Live",
-      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cnbc",
       "name": "CNBC",
       "channelId": "UCvJJ_dzjViJCoLf5uKUTwoA",
-      "live": true,
-      "videoId": "9NyxcX3rhQs",
-      "title": "LIVE: CNBC Marathon - Documentaries and deep dives 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "2v8icom3aeE",
-      "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
-      "thumbnail": "https://i.ytimg.com/vi/2v8icom3aeE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -227,10 +182,7 @@
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "channel4news",
@@ -248,10 +200,7 @@
       "id": "cna",
       "name": "CNA",
       "channelId": "UC83jt4dlz1Gjl58fzQrrKZg",
-      "live": true,
-      "videoId": "-PWMxjBgr0k",
-      "title": "CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows",
-      "thumbnail": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg"
+      "live": false
     }
   ],
   "health": {
@@ -261,7 +210,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-12T03:36:40.233Z",
+      "at": "2026-12-12T18:57:39.111Z",
       "checked": 33,
       "errors": 0
     }
