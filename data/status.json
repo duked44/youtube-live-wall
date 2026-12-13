@@ -1,29 +1,41 @@
 {
-  "generatedAt": "2026-12-12T18:57:39.111Z",
+  "generatedAt": "2026-12-13T07:53:44.735Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "sxVFklD-0rk",
+      "title": "Serbia Explosions (at Explosives Factory in Barič) - LIVE Updates & Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/sxVFklD-0rk/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": false
+      "live": true,
+      "videoId": "4Ai37h3vUp8",
+      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
+      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": false
+      "live": true,
+      "videoId": "hKG-08KsSAE",
+      "title": "Commerce Secretary Howard Lutnick testifies before Senate",
+      "thumbnail": "https://i.ytimg.com/vi/hKG-08KsSAE/hqdefault.jpg"
     },
     {
       "id": "foxnews",
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
-      "live": false
+      "live": true,
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -41,7 +53,10 @@
       "id": "bbcnews",
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
-      "live": false
+      "live": true,
+      "videoId": "-NabWfv-VdA",
+      "title": "Watch BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -95,25 +110,37 @@
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "live": false
+      "live": true,
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "live": false
+      "live": true,
+      "videoId": "_JtO0FyJJE8",
+      "title": "LIVE: NBC News NOW",
+      "thumbnail": "https://i.ytimg.com/vi/_JtO0FyJJE8/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": false
+      "live": true,
+      "videoId": "MzCMYABHGss",
+      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/MzCMYABHGss/hqdefault.jpg"
     },
     {
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
-      "live": false
+      "live": true,
+      "videoId": "yD2DZt0lq24",
+      "title": "Stream the best of CNN Originals 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
     },
     {
       "id": "msnow",
@@ -126,39 +153,54 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "4SrFc87iK5E",
+      "title": "Sunday Morning with... Salma Shah | 13 December 2026",
+      "thumbnail": "https://i.ytimg.com/vi/4SrFc87iK5E/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
       "name": "Al Jazeera English",
       "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "live": false
+      "live": true,
+      "videoId": "gCNeDWCI0vo",
+      "title": "🔴 Al Jazeera English | Live",
+      "thumbnail": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg"
     },
     {
       "id": "dwnews",
       "name": "DW News",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
-      "live": false
+      "live": true,
+      "videoId": "LuKwFajn37U",
+      "title": "DW News livestream | Headline news from around the world",
+      "thumbnail": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg"
     },
     {
       "id": "france24-en",
       "name": "FRANCE 24 English",
       "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "live": false
+      "live": true,
+      "videoId": "HvZt-nh9sGg",
+      "title": "FRANCE 24 English – LIVE – International Breaking News & Top stories - 24/7 stream",
+      "thumbnail": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg"
     },
     {
       "id": "bloomberg-tv",
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "live": false
+      "live": true,
+      "videoId": "QB5BNdBFujE",
+      "title": "Bloomberg Business News Live",
+      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
     },
     {
       "id": "cnbc",
       "name": "CNBC",
       "channelId": "UCvJJ_dzjViJCoLf5uKUTwoA",
-      "live": false
+      "live": true,
+      "videoId": "9NyxcX3rhQs",
+      "title": "LIVE: CNBC Marathon - Documentaries and deep dives 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg"
     },
     {
       "id": "pbsnewshour",
@@ -182,7 +224,10 @@
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "live": false
+      "live": true,
+      "videoId": "0EUeHpg3VdM",
+      "title": "Cop31 plenary continues following repeated delays - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -200,7 +245,10 @@
       "id": "cna",
       "name": "CNA",
       "channelId": "UC83jt4dlz1Gjl58fzQrrKZg",
-      "live": false
+      "live": true,
+      "videoId": "-PWMxjBgr0k",
+      "title": "CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows",
+      "thumbnail": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg"
     }
   ],
   "health": {
@@ -210,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-12T18:57:39.111Z",
+      "at": "2026-12-13T07:53:44.735Z",
       "checked": 33,
       "errors": 0
     }
