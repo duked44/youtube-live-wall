@@ -1,23 +1,20 @@
 {
-  "generatedAt": "2026-12-13T07:53:44.735Z",
+  "generatedAt": "2026-12-13T23:27:37.334Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "sxVFklD-0rk",
-      "title": "Serbia Explosions (at Explosives Factory in Barič) - LIVE Updates & Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/sxVFklD-0rk/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "4Ai37h3vUp8",
-      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
-      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
+      "videoId": "cv9KcnWyPVw",
+      "title": "WATCH LIVE: Democratic Socialist Nithya Raman Sworn In As New Mayor Of Los Angeles",
+      "thumbnail": "https://i.ytimg.com/vi/cv9KcnWyPVw/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -128,10 +125,7 @@
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": true,
-      "videoId": "MzCMYABHGss",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/MzCMYABHGss/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cnn",
@@ -153,9 +147,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "4SrFc87iK5E",
-      "title": "Sunday Morning with... Salma Shah | 13 December 2026",
-      "thumbnail": "https://i.ytimg.com/vi/4SrFc87iK5E/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -258,7 +252,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-13T07:53:44.735Z",
+      "at": "2026-12-13T23:27:37.334Z",
       "checked": 33,
       "errors": 0
     }
