@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T10:57:16.088Z",
+  "generatedAt": "2026-12-15T08:25:45.852Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,9 +12,9 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "_FdDP2lkJg8",
-      "title": "LIVE: ‘Protect College Sports Act’ Debated By Lawmakers In House Rules Committee",
-      "thumbnail": "https://i.ytimg.com/vi/_FdDP2lkJg8/hqdefault.jpg"
+      "videoId": "4Ai37h3vUp8",
+      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
+      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -96,18 +96,15 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "wsTS9lCPT24",
-      "title": "Kilauea volcano LIVE: Eruption in Hawaii",
-      "thumbnail": "https://i.ytimg.com/vi/wsTS9lCPT24/hqdefault.jpg"
+      "videoId": "PuqI5Xj3ktg",
+      "title": "LIVE: Albania's Edi Rama and the EU's Marta Kos speak on membership talks",
+      "thumbnail": "https://i.ytimg.com/vi/PuqI5Xj3ktg/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "kC45oDiahlI",
-      "title": "LIVE: Blasts at Serbian explosives plant kill 14",
-      "thumbnail": "https://i.ytimg.com/vi/kC45oDiahlI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
@@ -123,15 +120,18 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "_JtO0FyJJE8",
+      "videoId": "xZEcWK5nezA",
       "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/_JtO0FyJJE8/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/xZEcWK5nezA/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": false
+      "live": true,
+      "videoId": "YTdx0egermA",
+      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/YTdx0egermA/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -153,9 +153,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "IX-JsNjqgEc",
-      "title": "Kemi Badenoch demands PM 'comes clean on welfare'",
-      "thumbnail": "https://i.ytimg.com/vi/IX-JsNjqgEc/hqdefault.jpg"
+      "videoId": "8xJlCGML1sE",
+      "title": "'I do not like or respect a few of you,' Trump tells G20 | Mornings with Frost",
+      "thumbnail": "https://i.ytimg.com/vi/8xJlCGML1sE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -258,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-14T10:57:16.088Z",
+      "at": "2026-12-15T08:25:45.852Z",
       "checked": 33,
       "errors": 0
     }
