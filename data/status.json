@@ -1,23 +1,20 @@
 {
-  "generatedAt": "2026-12-16T03:52:32.531Z",
+  "generatedAt": "2026-12-16T14:59:50.661Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "xmBHOxTHrf8",
-      "title": "Border Patrol Agent Charged with Murder in Alex Pretti Shooting - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/xmBHOxTHrf8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "rIB5cRsxN6g",
-      "title": "LIVE: Senate Judiciary Committee Holds Hearing On Court Packing As 2026 Comes To A Close",
-      "thumbnail": "https://i.ytimg.com/vi/rIB5cRsxN6g/hqdefault.jpg"
+      "videoId": "1E7o-7cbGZk",
+      "title": "LIVE: Congress Holds Session In The Final Hours Of GOP Majority",
+      "thumbnail": "https://i.ytimg.com/vi/1E7o-7cbGZk/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -33,9 +30,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "R0Yobbp5sgI",
+      "title": "WATCH LIVE: House hearing on US competition with China",
+      "thumbnail": "https://i.ytimg.com/vi/R0Yobbp5sgI/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -54,9 +51,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "-NabWfv-VdA",
-      "title": "Watch BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
+      "videoId": "QN6yf4xHOvc",
+      "title": "LIVE: Reaction to proposed BBC funding changes | BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/QN6yf4xHOvc/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -99,9 +96,9 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "Md251Z16-wQ",
-      "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
-      "thumbnail": "https://i.ytimg.com/vi/Md251Z16-wQ/hqdefault.jpg"
+      "videoId": "pj1Ztu75hj8",
+      "title": "LIVE: Kevin McCarthy and Jake Sullivan testify at House hearing on US-China competition",
+      "thumbnail": "https://i.ytimg.com/vi/pj1Ztu75hj8/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -117,27 +114,27 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KhggLQqQ5tg",
-      "title": "LIVE: ABC News Live - Tuesday, December 15",
-      "thumbnail": "https://i.ytimg.com/vi/KhggLQqQ5tg/hqdefault.jpg"
+      "videoId": "FO5fjWQ2a_o",
+      "title": "LIVE: ABC News Live - Wednesday, December 16",
+      "thumbnail": "https://i.ytimg.com/vi/FO5fjWQ2a_o/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "WIADwJfzc90",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/WIADwJfzc90/hqdefault.jpg"
+      "videoId": "YW-ZH8IGBt8",
+      "title": "LIVE: NBC News NOW - Dec. 16",
+      "thumbnail": "https://i.ytimg.com/vi/YW-ZH8IGBt8/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "Zy8um6RRITs",
+      "videoId": "5VnRL7d_SHM",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/Zy8um6RRITs/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/5VnRL7d_SHM/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -159,9 +156,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "shwi1tleepA",
+      "title": "Day three | Maggie Oliver gives evidence at grooming gangs inquiry",
+      "thumbnail": "https://i.ytimg.com/vi/shwi1tleepA/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -227,16 +224,19 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "-mpBeYE1dNw",
+      "title": "LIVE: Dec. 16— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/-mpBeYE1dNw/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "videoId": "cqRapqMOXsI",
+      "title": "Lisa Nandy sets out the government’s future funding plan for the BBC - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/cqRapqMOXsI/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -267,7 +267,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-16T03:52:32.531Z",
+      "at": "2026-12-16T14:59:50.661Z",
       "checked": 33,
       "errors": 0
     }
