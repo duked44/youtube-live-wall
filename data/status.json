@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:59:50.661Z",
+  "generatedAt": "2026-12-16T22:35:09.645Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -30,9 +30,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "R0Yobbp5sgI",
-      "title": "WATCH LIVE: House hearing on US competition with China",
-      "thumbnail": "https://i.ytimg.com/vi/R0Yobbp5sgI/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -50,10 +50,7 @@
       "id": "bbcnews",
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
-      "live": true,
-      "videoId": "QN6yf4xHOvc",
-      "title": "LIVE: Reaction to proposed BBC funding changes | BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/QN6yf4xHOvc/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "dailywire",
@@ -95,19 +92,16 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "pj1Ztu75hj8",
-      "title": "LIVE: Kevin McCarthy and Jake Sullivan testify at House hearing on US-China competition",
-      "thumbnail": "https://i.ytimg.com/vi/pj1Ztu75hj8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "usHAxjhGWoQ",
-      "title": "LIVE: Thailand holds royal cremation rites for Queen Mother Sirikit",
-      "thumbnail": "https://i.ytimg.com/vi/usHAxjhGWoQ/hqdefault.jpg"
+      "videoId": "CTeM182olfs",
+      "title": "LIVE: India-EU free trade deal signed in Brussels",
+      "thumbnail": "https://i.ytimg.com/vi/CTeM182olfs/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -141,9 +135,9 @@
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "yD2DZt0lq24",
-      "title": "Stream the best of CNN Originals 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
+      "videoId": "GotlA1KKWoo",
+      "title": "CNN Headlines: 24/7 Live News",
+      "thumbnail": "https://i.ytimg.com/vi/GotlA1KKWoo/hqdefault.jpg"
     },
     {
       "id": "msnow",
@@ -156,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "shwi1tleepA",
-      "title": "Day three | Maggie Oliver gives evidence at grooming gangs inquiry",
-      "thumbnail": "https://i.ytimg.com/vi/shwi1tleepA/hqdefault.jpg"
+      "videoId": "Z6Ox3znVGik",
+      "title": "Burnham promises new direction for Britain in ten-year plan | The Wrap with Anna Botting",
+      "thumbnail": "https://i.ytimg.com/vi/Z6Ox3znVGik/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -210,9 +204,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "Q_kI7yo9Pdk",
-      "title": "WATCH LIVE: Trump hosts bilateral dinner with China’s Xi at G20 summit",
-      "thumbnail": "https://i.ytimg.com/vi/Q_kI7yo9Pdk/hqdefault.jpg"
+      "videoId": "Z4oE4y36crY",
+      "title": "WATCH LIVE: Senate gavels in, with farm bill, NDAA, FISA extension still in progress",
+      "thumbnail": "https://i.ytimg.com/vi/Z4oE4y36crY/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -234,9 +228,9 @@
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "cqRapqMOXsI",
-      "title": "Lisa Nandy sets out the government’s future funding plan for the BBC - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/cqRapqMOXsI/hqdefault.jpg"
+      "videoId": "0EUeHpg3VdM",
+      "title": "Cop31 plenary continues following repeated delays - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -262,12 +256,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 2,
-      "channelChecks": 66,
+      "runs": 3,
+      "channelChecks": 99,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-16T14:59:50.661Z",
+      "at": "2026-12-16T22:35:09.645Z",
       "checked": 33,
       "errors": 0
     }
