@@ -1,20 +1,23 @@
 {
-  "generatedAt": "2026-12-15T08:25:45.852Z",
+  "generatedAt": "2026-12-16T03:52:32.531Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "xmBHOxTHrf8",
+      "title": "Border Patrol Agent Charged with Murder in Alex Pretti Shooting - LIVE Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/xmBHOxTHrf8/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "4Ai37h3vUp8",
-      "title": "LIVE: Assassination Of Robert F. Kennedy Probed In The House Oversight Committee",
-      "thumbnail": "https://i.ytimg.com/vi/4Ai37h3vUp8/hqdefault.jpg"
+      "videoId": "rIB5cRsxN6g",
+      "title": "LIVE: Senate Judiciary Committee Holds Hearing On Court Packing As 2026 Comes To A Close",
+      "thumbnail": "https://i.ytimg.com/vi/rIB5cRsxN6g/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -96,42 +99,45 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "PuqI5Xj3ktg",
-      "title": "LIVE: Albania's Edi Rama and the EU's Marta Kos speak on membership talks",
-      "thumbnail": "https://i.ytimg.com/vi/PuqI5Xj3ktg/hqdefault.jpg"
+      "videoId": "Md251Z16-wQ",
+      "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
+      "thumbnail": "https://i.ytimg.com/vi/Md251Z16-wQ/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "usHAxjhGWoQ",
+      "title": "LIVE: Thailand holds royal cremation rites for Queen Mother Sirikit",
+      "thumbnail": "https://i.ytimg.com/vi/usHAxjhGWoQ/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "KhggLQqQ5tg",
+      "title": "LIVE: ABC News Live - Tuesday, December 15",
+      "thumbnail": "https://i.ytimg.com/vi/KhggLQqQ5tg/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "xZEcWK5nezA",
+      "videoId": "WIADwJfzc90",
       "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/xZEcWK5nezA/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/WIADwJfzc90/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "YTdx0egermA",
+      "videoId": "Zy8um6RRITs",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/YTdx0egermA/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/Zy8um6RRITs/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -153,9 +159,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "8xJlCGML1sE",
-      "title": "'I do not like or respect a few of you,' Trump tells G20 | Mornings with Frost",
-      "thumbnail": "https://i.ytimg.com/vi/8xJlCGML1sE/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -206,7 +212,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "Q_kI7yo9Pdk",
+      "title": "WATCH LIVE: Trump hosts bilateral dinner with China’s Xi at G20 summit",
+      "thumbnail": "https://i.ytimg.com/vi/Q_kI7yo9Pdk/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -258,7 +267,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-15T08:25:45.852Z",
+      "at": "2026-12-16T03:52:32.531Z",
       "checked": 33,
       "errors": 0
     }
