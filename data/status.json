@@ -1,44 +1,50 @@
 {
-  "generatedAt": "2026-12-17T08:57:13.265Z",
+  "generatedAt": "2026-12-17T15:42:01.736Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "oihJyNELUUs",
+      "title": "Howard Lutnick Testifies Before Congress - LIVE Breaking News Coverage (Senate Hearing)",
+      "thumbnail": "https://i.ytimg.com/vi/oihJyNELUUs/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "hOP0g3eqQRs",
-      "title": "LIVE: Howard Lutnick Testifies On Nvidia And Chip Export Controls To The Senate Banking Committee",
-      "thumbnail": "https://i.ytimg.com/vi/hOP0g3eqQRs/hqdefault.jpg"
+      "videoId": "MATR64I2doc",
+      "title": "LIVE: House Lawmakers Attempt To Override Trump Veto Of Epstein Files Transparency Act",
+      "thumbnail": "https://i.ytimg.com/vi/MATR64I2doc/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
       "live": true,
-      "videoId": "hKG-08KsSAE",
-      "title": "Commerce Secretary Howard Lutnick testifies before Senate",
-      "thumbnail": "https://i.ytimg.com/vi/hKG-08KsSAE/hqdefault.jpg"
+      "videoId": "LIbENe6CSJw",
+      "title": "U.S. House Vote to Override Trump Veto on Epstein Files Release",
+      "thumbnail": "https://i.ytimg.com/vi/LIbENe6CSJw/hqdefault.jpg"
     },
     {
       "id": "foxnews",
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "iPFR-dOck40",
+      "title": "WATCH LIVE: Howard Lutnick testifies on alleged AI chip diversion to China",
+      "thumbnail": "https://i.ytimg.com/vi/iPFR-dOck40/hqdefault.jpg"
     },
     {
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": false
+      "live": true,
+      "videoId": "h5xqmARQqd4",
+      "title": "LIVE: Howard Lutnick Testifies Before Senate Banking Committee Amid Bombshell NVIDIA Scandal",
+      "thumbnail": "https://i.ytimg.com/vi/h5xqmARQqd4/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -96,69 +102,72 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "w6xG3gOt2c8",
-      "title": "LIVE: Andy Burnham announces a 10-year plan to fix Britain",
-      "thumbnail": "https://i.ytimg.com/vi/w6xG3gOt2c8/hqdefault.jpg"
+      "videoId": "BlWCplL7YTQ",
+      "title": "LIVE: House holds a vote to override Trump’s veto of Epstein files bill",
+      "thumbnail": "https://i.ytimg.com/vi/BlWCplL7YTQ/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "CTeM182olfs",
-      "title": "LIVE: India-EU free trade deal signed in Brussels",
-      "thumbnail": "https://i.ytimg.com/vi/CTeM182olfs/hqdefault.jpg"
+      "videoId": "PY4qP_ZN4Zo",
+      "title": "LIVE: Outside Maduro hearing in New York",
+      "thumbnail": "https://i.ytimg.com/vi/PY4qP_ZN4Zo/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "gZN7O7jGvSA",
+      "title": "LIVE: Secretary Lutnick faces questions over how Nvidia chips allegedly ended up in China",
+      "thumbnail": "https://i.ytimg.com/vi/gZN7O7jGvSA/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "Mfm4BU605KA",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/Mfm4BU605KA/hqdefault.jpg"
+      "videoId": "bttZk8G56Tc",
+      "title": "LIVE: Commerce Secretary Howard Lutnick testifies before Congress on Nvidia | NBC News",
+      "thumbnail": "https://i.ytimg.com/vi/bttZk8G56Tc/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "1KzQwKAYbU8",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/1KzQwKAYbU8/hqdefault.jpg"
+      "videoId": "vF3SVtOAAJw",
+      "title": "Watch Live: Commerce Secretary Howard Lutnick testifies about AI chip exports at Senate hearing",
+      "thumbnail": "https://i.ytimg.com/vi/vF3SVtOAAJw/hqdefault.jpg"
     },
     {
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "yD2DZt0lq24",
-      "title": "Stream the best of CNN Originals 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
+      "videoId": "wC49FsPXkZw",
+      "title": "Live: House votes on overriding Trump’s Epstein bill veto",
+      "thumbnail": "https://i.ytimg.com/vi/wC49FsPXkZw/hqdefault.jpg"
     },
     {
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": false
+      "live": true,
+      "videoId": "LG20IeniMj8",
+      "title": "LIVE: House voting to OVERRIDE TRUMP VETO of Epstein files bill",
+      "thumbnail": "https://i.ytimg.com/vi/LG20IeniMj8/hqdefault.jpg"
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "7skmqLmDhX8",
-      "title": "Burnham to set out his 10-year plan",
-      "thumbnail": "https://i.ytimg.com/vi/7skmqLmDhX8/hqdefault.jpg"
+      "videoId": "HUUrKC83cis",
+      "title": "Cameras in court | Iranian spies face sentencing",
+      "thumbnail": "https://i.ytimg.com/vi/HUUrKC83cis/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -193,7 +202,7 @@
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
       "videoId": "QB5BNdBFujE",
-      "title": "Bloomberg Business News Live",
+      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
       "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
     },
     {
@@ -210,30 +219,36 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "Z4oE4y36crY",
-      "title": "WATCH LIVE: Senate gavels in, with farm bill, NDAA, FISA extension still in progress",
-      "thumbnail": "https://i.ytimg.com/vi/Z4oE4y36crY/hqdefault.jpg"
+      "videoId": "FfYF2idYdnU",
+      "title": "WATCH LIVE: Senate continues work on farm bill",
+      "thumbnail": "https://i.ytimg.com/vi/FfYF2idYdnU/hqdefault.jpg"
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": false
+      "live": true,
+      "videoId": "VK8xgZzrqBA",
+      "title": "Watch live: Howard Lutnick faces Senate questions over Nvidia chip exports to China",
+      "thumbnail": "https://i.ytimg.com/vi/VK8xgZzrqBA/hqdefault.jpg"
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "WXdTcs1Rjlc",
+      "title": "LIVE: Dec. 17— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/WXdTcs1Rjlc/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "videoId": "tKzb2zeAFoU",
+      "title": "US commerce secretary to face US senate over administration’s approach to AI - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/tKzb2zeAFoU/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -245,7 +260,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "5QR__1shQPY",
+      "title": "Carney participates in fireside chat hosted by Singapore's PM in Ottawa | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/5QR__1shQPY/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -264,7 +282,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-17T08:57:13.265Z",
+      "at": "2026-12-17T15:42:01.736Z",
       "checked": 33,
       "errors": 0
     }
