@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:35:09.645Z",
+  "generatedAt": "2026-12-17T02:47:15.791Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -50,7 +50,10 @@
       "id": "bbcnews",
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
-      "live": false
+      "live": true,
+      "videoId": "-NabWfv-VdA",
+      "title": "Watch BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -92,7 +95,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "M_F_GEyM9Bs",
+      "title": "LIVE: Royal funeral rites for Thailand’s Queen Mother Sirikit",
+      "thumbnail": "https://i.ytimg.com/vi/M_F_GEyM9Bs/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -117,27 +123,27 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "YW-ZH8IGBt8",
+      "videoId": "Mfm4BU605KA",
       "title": "LIVE: NBC News NOW - Dec. 16",
-      "thumbnail": "https://i.ytimg.com/vi/YW-ZH8IGBt8/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/Mfm4BU605KA/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "5VnRL7d_SHM",
+      "videoId": "1KzQwKAYbU8",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/5VnRL7d_SHM/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/1KzQwKAYbU8/hqdefault.jpg"
     },
     {
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "GotlA1KKWoo",
-      "title": "CNN Headlines: 24/7 Live News",
-      "thumbnail": "https://i.ytimg.com/vi/GotlA1KKWoo/hqdefault.jpg"
+      "videoId": "yD2DZt0lq24",
+      "title": "Stream the best of CNN Originals 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
     },
     {
       "id": "msnow",
@@ -150,9 +156,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "Z6Ox3znVGik",
-      "title": "Burnham promises new direction for Britain in ten-year plan | The Wrap with Anna Botting",
-      "thumbnail": "https://i.ytimg.com/vi/Z6Ox3znVGik/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -218,10 +224,7 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "-mpBeYE1dNw",
-      "title": "LIVE: Dec. 16— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/-mpBeYE1dNw/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -256,12 +259,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 3,
-      "channelChecks": 99,
+      "runs": 4,
+      "channelChecks": 132,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-16T22:35:09.645Z",
+      "at": "2026-12-17T02:47:15.791Z",
       "checked": 33,
       "errors": 0
     }
