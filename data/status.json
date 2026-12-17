@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:00:16.412Z",
+  "generatedAt": "2026-12-17T23:31:50.754Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,9 +12,9 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "XnIylGpLI-Q",
-      "title": "LIVE: Senate Overrides Trump Veto Of Epstein Files Transparency Act II",
-      "thumbnail": "https://i.ytimg.com/vi/XnIylGpLI-Q/hqdefault.jpg"
+      "videoId": "CLYkUlLu3mA",
+      "title": "LIVE: Erika Kirk, Karoline Leavitt, And More Speak At TPUSA AmericaFest 2026",
+      "thumbnail": "https://i.ytimg.com/vi/CLYkUlLu3mA/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -62,7 +62,10 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": false
+      "live": true,
+      "videoId": "5iVfmVs0s5E",
+      "title": "LIVE: AmFest Day 1 - Erika Kirk, Don Jr., Dennis Prager, Sec. Sean Duffy & Rachel Campos-Duffy",
+      "thumbnail": "https://i.ytimg.com/vi/5iVfmVs0s5E/hqdefault.jpg"
     },
     {
       "id": "insideedition",
@@ -98,10 +101,7 @@
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "041UYcZJyQM",
-      "title": "LIVE: Protesters block major junctions across Israel after Netanyahu rally call",
-      "thumbnail": "https://i.ytimg.com/vi/041UYcZJyQM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
@@ -117,9 +117,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "xjkCRAqEJ0Y",
+      "videoId": "rUIBfI8AZxM",
       "title": "LIVE: NBC News NOW - Dec. 17",
-      "thumbnail": "https://i.ytimg.com/vi/xjkCRAqEJ0Y/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/rUIBfI8AZxM/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -150,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "naCjAU_B3s4",
-      "title": "Scale of drug-facilitated sexual abuse exclusively revealed | The UK Tonight with Sarah-Jane Mee",
-      "thumbnail": "https://i.ytimg.com/vi/naCjAU_B3s4/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -204,18 +204,18 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "FfYF2idYdnU",
-      "title": "WATCH LIVE: Senate overrides Trump veto on Epstein bill, continues work on farm bill",
-      "thumbnail": "https://i.ytimg.com/vi/FfYF2idYdnU/hqdefault.jpg"
+      "videoId": "QddfNIUNPdg",
+      "title": "PBS News Hour live episode, Dec. 17, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/QddfNIUNPdg/hqdefault.jpg"
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
       "live": true,
-      "videoId": "HTlp8Q_ZLfA",
-      "title": "Senate grills Howard Lutnick on Nvidia scandal: Is he cooked? | Prove it! With Batya Ungar-Sargon",
-      "thumbnail": "https://i.ytimg.com/vi/HTlp8Q_ZLfA/hqdefault.jpg"
+      "videoId": "Q95ohz4CfPU",
+      "title": "Dark Christmas Resurgence: The origins of Saint Nick's half-goat, half-demon companion",
+      "thumbnail": "https://i.ytimg.com/vi/Q95ohz4CfPU/hqdefault.jpg"
     },
     {
       "id": "scrippsnews",
@@ -264,7 +264,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-17T20:00:16.412Z",
+      "at": "2026-12-17T23:31:50.754Z",
       "checked": 33,
       "errors": 0
     }
