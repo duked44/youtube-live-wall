@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T15:27:59.352Z",
+  "generatedAt": "2026-12-18T19:59:12.919Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,9 +12,9 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "4glK1Xwpt0E",
-      "title": "LIVE: Luigi Mangione Faces Sentencing In New York",
-      "thumbnail": "https://i.ytimg.com/vi/4glK1Xwpt0E/hqdefault.jpg"
+      "videoId": "gMyuAVuK5cc",
+      "title": "LIVE: Turning Point USA Holds Day 2 Of AmericaFest 2026 In Phoenix, Arizona",
+      "thumbnail": "https://i.ytimg.com/vi/gMyuAVuK5cc/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -27,18 +27,15 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "RsaWJuP4Oo4",
+      "title": "WATCH LIVE: Turning Point USA hosts Day 2 of AmericaFest 2026",
+      "thumbnail": "https://i.ytimg.com/vi/RsaWJuP4Oo4/hqdefault.jpg"
     },
     {
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": true,
-      "videoId": "Fi7P8cBVBFw",
-      "title": "Live: Funeral Service for Jacky Liang in Brooklyn",
-      "thumbnail": "https://i.ytimg.com/vi/Fi7P8cBVBFw/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "livenowfromfox",
@@ -51,9 +48,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "-NabWfv-VdA",
-      "title": "Watch BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
+      "videoId": "buug6eatlFc",
+      "title": "LIVE: Luigi Mangione to be sentenced over killing of healthcare boss | BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/buug6eatlFc/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -65,7 +62,10 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": false
+      "live": true,
+      "videoId": "qyM0QRQQVsI",
+      "title": "LIVE: AmFest Day 2 - Sec. Pete Hegseth, Michael Knowles, John McEntee, debates, & more!",
+      "thumbnail": "https://i.ytimg.com/vi/qyM0QRQQVsI/hqdefault.jpg"
     },
     {
       "id": "insideedition",
@@ -105,9 +105,9 @@
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "15BQ0xi0ic8",
-      "title": "LIVE: Outside court ahead of Luigi Mangione sentencing in New York",
-      "thumbnail": "https://i.ytimg.com/vi/15BQ0xi0ic8/hqdefault.jpg"
+      "videoId": "ubmG2UNOfHc",
+      "title": "LIVE: Protesters rally against ICE at LAX airport",
+      "thumbnail": "https://i.ytimg.com/vi/ubmG2UNOfHc/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -210,9 +210,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "bmEDwBMPMas",
-      "title": "WATCH LIVE: Senate expected to vote on farm bill",
-      "thumbnail": "https://i.ytimg.com/vi/bmEDwBMPMas/hqdefault.jpg"
+      "videoId": "jDmIcIZebOE",
+      "title": "WATCH LIVE: Pete Hegseth, Matt Gaetz expected to speak on Day 2 of Turning Point USA AmericaFest",
+      "thumbnail": "https://i.ytimg.com/vi/jDmIcIZebOE/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -248,10 +248,7 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": true,
-      "videoId": "U04KHnhkfRM",
-      "title": "Reaction outside court after Luigi Mangione sentenced in killing of UnitedHealthcare CEO | LIVE",
-      "thumbnail": "https://i.ytimg.com/vi/U04KHnhkfRM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cna",
@@ -270,7 +267,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-18T15:27:59.352Z",
+      "at": "2026-12-18T19:59:12.919Z",
       "checked": 33,
       "errors": 0
     }
