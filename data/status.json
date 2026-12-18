@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:50:33.775Z",
+  "generatedAt": "2026-12-18T15:27:59.352Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,9 +12,9 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "gMyuAVuK5cc",
-      "title": "LIVE: Turning Point USA Holds Day 2 Of AmericaFest 2026 In Phoenix, Arizona",
-      "thumbnail": "https://i.ytimg.com/vi/gMyuAVuK5cc/hqdefault.jpg"
+      "videoId": "4glK1Xwpt0E",
+      "title": "LIVE: Luigi Mangione Faces Sentencing In New York",
+      "thumbnail": "https://i.ytimg.com/vi/4glK1Xwpt0E/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -35,7 +35,10 @@
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": false
+      "live": true,
+      "videoId": "Fi7P8cBVBFw",
+      "title": "Live: Funeral Service for Jacky Liang in Brooklyn",
+      "thumbnail": "https://i.ytimg.com/vi/Fi7P8cBVBFw/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -93,42 +96,45 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "h0JRDgGKJ5Q",
-      "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
-      "thumbnail": "https://i.ytimg.com/vi/h0JRDgGKJ5Q/hqdefault.jpg"
+      "videoId": "9u93L-NuMTY",
+      "title": "LIVE: Luigi Mangione sentencing in UnitedHealthcare CEO killing",
+      "thumbnail": "https://i.ytimg.com/vi/9u93L-NuMTY/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "15BQ0xi0ic8",
+      "title": "LIVE: Outside court ahead of Luigi Mangione sentencing in New York",
+      "thumbnail": "https://i.ytimg.com/vi/15BQ0xi0ic8/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "rXf1YlxrP9s",
+      "title": "LIVE: ABC News Live - Friday, December 18",
+      "thumbnail": "https://i.ytimg.com/vi/rXf1YlxrP9s/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "rUIBfI8AZxM",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/rUIBfI8AZxM/hqdefault.jpg"
+      "videoId": "7r0nbR3nnaA",
+      "title": "LIVE: NBC News NOW - Dec. 18",
+      "thumbnail": "https://i.ytimg.com/vi/7r0nbR3nnaA/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "-_D2x5vSXNE",
+      "videoId": "RJz_Fy8L36s",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/-_D2x5vSXNE/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/RJz_Fy8L36s/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -150,9 +156,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "bfNug2t8nKE",
-      "title": "Former death row prisoner walks free from court | Mornings",
-      "thumbnail": "https://i.ytimg.com/vi/bfNug2t8nKE/hqdefault.jpg"
+      "videoId": "dsdXcfavjDw",
+      "title": "Luigi Mangione sentencing | Live outside NY federal court",
+      "thumbnail": "https://i.ytimg.com/vi/dsdXcfavjDw/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -203,7 +209,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "bmEDwBMPMas",
+      "title": "WATCH LIVE: Senate expected to vote on farm bill",
+      "thumbnail": "https://i.ytimg.com/vi/bmEDwBMPMas/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -215,7 +224,10 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "UP7Gd_Ioxc4",
+      "title": "LIVE: Dec. 18— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/UP7Gd_Ioxc4/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -236,7 +248,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "U04KHnhkfRM",
+      "title": "Reaction outside court after Luigi Mangione sentenced in killing of UnitedHealthcare CEO | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/U04KHnhkfRM/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -255,7 +270,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-18T08:50:33.775Z",
+      "at": "2026-12-18T15:27:59.352Z",
       "checked": 33,
       "errors": 0
     }
