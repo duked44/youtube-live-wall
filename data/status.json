@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:31:50.754Z",
+  "generatedAt": "2026-12-18T02:40:45.283Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -126,18 +126,18 @@
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "45sC9z0v4jE",
+      "videoId": "-_D2x5vSXNE",
       "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/45sC9z0v4jE/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/-_D2x5vSXNE/hqdefault.jpg"
     },
     {
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "yD2DZt0lq24",
-      "title": "Stream the best of CNN Originals 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
+      "videoId": "uESH_J3xCkQ",
+      "title": "A mother on child loss and ‘trying every day to survive’",
+      "thumbnail": "https://i.ytimg.com/vi/uESH_J3xCkQ/hqdefault.jpg"
     },
     {
       "id": "msnow",
@@ -204,27 +204,21 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "QddfNIUNPdg",
-      "title": "PBS News Hour live episode, Dec. 17, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/QddfNIUNPdg/hqdefault.jpg"
+      "videoId": "FfYF2idYdnU",
+      "title": "WATCH LIVE: Senate overrides Trump veto on Epstein bill, continues work on farm bill",
+      "thumbnail": "https://i.ytimg.com/vi/FfYF2idYdnU/hqdefault.jpg"
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": true,
-      "videoId": "Q95ohz4CfPU",
-      "title": "Dark Christmas Resurgence: The origins of Saint Nick's half-goat, half-demon companion",
-      "thumbnail": "https://i.ytimg.com/vi/Q95ohz4CfPU/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "WXdTcs1Rjlc",
-      "title": "LIVE: Dec. 17— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/WXdTcs1Rjlc/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -259,12 +253,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 5,
-      "channelChecks": 165,
+      "runs": 6,
+      "channelChecks": 198,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-17T23:31:50.754Z",
+      "at": "2026-12-18T02:40:45.283Z",
       "checked": 33,
       "errors": 0
     }
