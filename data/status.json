@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:40:45.283Z",
+  "generatedAt": "2026-12-18T08:50:33.775Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,9 +12,9 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "CLYkUlLu3mA",
-      "title": "LIVE: Erika Kirk, Karoline Leavitt, And More Speak At TPUSA AmericaFest 2026",
-      "thumbnail": "https://i.ytimg.com/vi/CLYkUlLu3mA/hqdefault.jpg"
+      "videoId": "gMyuAVuK5cc",
+      "title": "LIVE: Turning Point USA Holds Day 2 Of AmericaFest 2026 In Phoenix, Arizona",
+      "thumbnail": "https://i.ytimg.com/vi/gMyuAVuK5cc/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -62,10 +62,7 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": true,
-      "videoId": "5iVfmVs0s5E",
-      "title": "LIVE: AmFest Day 1 - Erika Kirk, Don Jr., Dennis Prager, Sec. Sean Duffy & Rachel Campos-Duffy",
-      "thumbnail": "https://i.ytimg.com/vi/5iVfmVs0s5E/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "insideedition",
@@ -95,7 +92,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "h0JRDgGKJ5Q",
+      "title": "LIVE: Royal cremation procession for Thailand's Queen Mother Sirikit",
+      "thumbnail": "https://i.ytimg.com/vi/h0JRDgGKJ5Q/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -108,9 +108,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "36Ml58t81Lw",
-      "title": "LIVE: ABC News Live - Thursday, December 17",
-      "thumbnail": "https://i.ytimg.com/vi/36Ml58t81Lw/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -118,7 +118,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "rUIBfI8AZxM",
-      "title": "LIVE: NBC News NOW - Dec. 17",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/rUIBfI8AZxM/hqdefault.jpg"
     },
     {
@@ -135,9 +135,9 @@
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "uESH_J3xCkQ",
-      "title": "A mother on child loss and ‘trying every day to survive’",
-      "thumbnail": "https://i.ytimg.com/vi/uESH_J3xCkQ/hqdefault.jpg"
+      "videoId": "yD2DZt0lq24",
+      "title": "Stream the best of CNN Originals 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
     },
     {
       "id": "msnow",
@@ -150,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "bfNug2t8nKE",
+      "title": "Former death row prisoner walks free from court | Mornings",
+      "thumbnail": "https://i.ytimg.com/vi/bfNug2t8nKE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -203,10 +203,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "FfYF2idYdnU",
-      "title": "WATCH LIVE: Senate overrides Trump veto on Epstein bill, continues work on farm bill",
-      "thumbnail": "https://i.ytimg.com/vi/FfYF2idYdnU/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -258,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-18T02:40:45.283Z",
+      "at": "2026-12-18T08:50:33.775Z",
       "checked": 33,
       "errors": 0
     }
