@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T19:59:12.919Z",
+  "generatedAt": "2026-12-18T23:32:14.907Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -48,9 +48,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "buug6eatlFc",
-      "title": "LIVE: Luigi Mangione to be sentenced over killing of healthcare boss | BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/buug6eatlFc/hqdefault.jpg"
+      "videoId": "-NabWfv-VdA",
+      "title": "Watch BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -95,19 +95,16 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "9u93L-NuMTY",
-      "title": "LIVE: Luigi Mangione sentencing in UnitedHealthcare CEO killing",
-      "thumbnail": "https://i.ytimg.com/vi/9u93L-NuMTY/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "ubmG2UNOfHc",
+      "videoId": "hOf3Lsp932w",
       "title": "LIVE: Protesters rally against ICE at LAX airport",
-      "thumbnail": "https://i.ytimg.com/vi/ubmG2UNOfHc/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/hOf3Lsp932w/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -123,9 +120,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "7r0nbR3nnaA",
+      "videoId": "UcCVR3sMY24",
       "title": "LIVE: NBC News NOW - Dec. 18",
-      "thumbnail": "https://i.ytimg.com/vi/7r0nbR3nnaA/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/UcCVR3sMY24/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -156,9 +153,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "dsdXcfavjDw",
-      "title": "Luigi Mangione sentencing | Live outside NY federal court",
-      "thumbnail": "https://i.ytimg.com/vi/dsdXcfavjDw/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -210,9 +207,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "jDmIcIZebOE",
-      "title": "WATCH LIVE: Pete Hegseth, Matt Gaetz expected to speak on Day 2 of Turning Point USA AmericaFest",
-      "thumbnail": "https://i.ytimg.com/vi/jDmIcIZebOE/hqdefault.jpg"
+      "videoId": "3EzTfkiDoWA",
+      "title": "PBS News Hour live episode, Dec. 18, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/3EzTfkiDoWA/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -224,10 +221,7 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "UP7Gd_Ioxc4",
-      "title": "LIVE: Dec. 18— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/UP7Gd_Ioxc4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -262,12 +256,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 6,
-      "channelChecks": 198,
+      "runs": 5,
+      "channelChecks": 165,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-18T19:59:12.919Z",
+      "at": "2026-12-18T23:32:14.907Z",
       "checked": 33,
       "errors": 0
     }
