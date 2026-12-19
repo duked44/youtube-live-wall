@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:32:14.907Z",
+  "generatedAt": "2026-12-19T02:35:40.832Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -207,9 +207,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "3EzTfkiDoWA",
-      "title": "PBS News Hour live episode, Dec. 18, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/3EzTfkiDoWA/hqdefault.jpg"
+      "videoId": "bmEDwBMPMas",
+      "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
+      "thumbnail": "https://i.ytimg.com/vi/bmEDwBMPMas/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -256,12 +256,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 5,
-      "channelChecks": 165,
+      "runs": 6,
+      "channelChecks": 198,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-18T23:32:14.907Z",
+      "at": "2026-12-19T02:35:40.832Z",
       "checked": 33,
       "errors": 0
     }
