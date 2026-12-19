@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T18:48:21.486Z",
+  "generatedAt": "2026-12-19T21:46:04.728Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -30,9 +30,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "B9ImZR-mPFM",
-      "title": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
-      "thumbnail": "https://i.ytimg.com/vi/B9ImZR-mPFM/hqdefault.jpg"
+      "videoId": "Un8KiUeTOpI",
+      "title": "WATCH: Turning Point USA hosts the third day of its annual AmericaFest",
+      "thumbnail": "https://i.ytimg.com/vi/Un8KiUeTOpI/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -261,7 +261,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-19T18:48:21.486Z",
+      "at": "2026-12-19T21:46:04.728Z",
       "checked": 33,
       "errors": 0
     }
