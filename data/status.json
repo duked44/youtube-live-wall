@@ -1,20 +1,23 @@
 {
-  "generatedAt": "2026-12-19T14:36:06.254Z",
+  "generatedAt": "2026-12-19T18:48:21.486Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "32MUTVu8UfI",
+      "title": "Israel Anti-Government Protests - LIVE Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/32MUTVu8UfI/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "SnjRGrCtI04",
-      "title": "LIVE: JD Vance, Tulsi Gabbard, And More Speak At Turning Point USA's AmericaFest",
-      "thumbnail": "https://i.ytimg.com/vi/SnjRGrCtI04/hqdefault.jpg"
+      "videoId": "J1UZ77TMeik",
+      "title": "LIVE: JD Vance, Spencer Pratt, Riley Gaines, And Others Address TPUSA's AmericaFest Day 3",
+      "thumbnail": "https://i.ytimg.com/vi/J1UZ77TMeik/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -27,9 +30,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "B9ImZR-mPFM",
+      "title": "WATCH: JD Vance speaks at Turning Point USA's AmericaFest in Phoenix",
+      "thumbnail": "https://i.ytimg.com/vi/B9ImZR-mPFM/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -62,7 +65,10 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": false
+      "live": true,
+      "videoId": "e0tMCjhmdE8",
+      "title": "LIVE: AmFest Day 3 - VP JD Vance, Rep. Brandon Gill, Spencer Pratt, Jesse Watters, and more!",
+      "thumbnail": "https://i.ytimg.com/vi/e0tMCjhmdE8/hqdefault.jpg"
     },
     {
       "id": "insideedition",
@@ -147,9 +153,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "siU-aSSqtJk",
-      "title": "Protesters gather in Paris as 70,000 officers deployed across France",
-      "thumbnail": "https://i.ytimg.com/vi/siU-aSSqtJk/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -183,9 +189,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "GwR_81WbYxg",
-      "title": "Trump Threatens to Withdraw Troops From Korea |  Bloomberg This Weekend: Dec 19, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/GwR_81WbYxg/hqdefault.jpg"
+      "videoId": "QB5BNdBFujE",
+      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
+      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -233,7 +239,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "5dN-j65cMn4",
+      "title": "Vancouver Whitecaps victory parade after 1st MLS Cup win | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/5dN-j65cMn4/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -252,7 +261,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-19T14:36:06.254Z",
+      "at": "2026-12-19T18:48:21.486Z",
       "checked": 33,
       "errors": 0
     }
