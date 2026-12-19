@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T02:35:40.832Z",
+  "generatedAt": "2026-12-19T08:32:49.193Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -12,9 +12,9 @@
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "gMyuAVuK5cc",
-      "title": "LIVE: Turning Point USA Holds Day 2 Of AmericaFest 2026 In Phoenix, Arizona",
-      "thumbnail": "https://i.ytimg.com/vi/gMyuAVuK5cc/hqdefault.jpg"
+      "videoId": "SnjRGrCtI04",
+      "title": "LIVE: JD Vance, Tulsi Gabbard, And More Speak At Turning Point USA's AmericaFest",
+      "thumbnail": "https://i.ytimg.com/vi/SnjRGrCtI04/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -27,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "RsaWJuP4Oo4",
-      "title": "WATCH LIVE: Turning Point USA hosts Day 2 of AmericaFest 2026",
-      "thumbnail": "https://i.ytimg.com/vi/RsaWJuP4Oo4/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -62,10 +62,7 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": true,
-      "videoId": "qyM0QRQQVsI",
-      "title": "LIVE: AmFest Day 2 - Sec. Pete Hegseth, Michael Knowles, John McEntee, debates, & more!",
-      "thumbnail": "https://i.ytimg.com/vi/qyM0QRQQVsI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "insideedition",
@@ -111,9 +108,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "rXf1YlxrP9s",
-      "title": "LIVE: ABC News Live - Friday, December 18",
-      "thumbnail": "https://i.ytimg.com/vi/rXf1YlxrP9s/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -121,17 +118,14 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "UcCVR3sMY24",
-      "title": "LIVE: NBC News NOW - Dec. 18",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/UcCVR3sMY24/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": true,
-      "videoId": "RJz_Fy8L36s",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/RJz_Fy8L36s/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cnn",
@@ -153,9 +147,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "f2cNA8M6oos",
+      "title": "Mornings with Jones & Melbourne | Saturday 19 December",
+      "thumbnail": "https://i.ytimg.com/vi/f2cNA8M6oos/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -206,10 +200,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "bmEDwBMPMas",
-      "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
-      "thumbnail": "https://i.ytimg.com/vi/bmEDwBMPMas/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -261,7 +252,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-19T02:35:40.832Z",
+      "at": "2026-12-19T08:32:49.193Z",
       "checked": 33,
       "errors": 0
     }
