@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:32:49.193Z",
+  "generatedAt": "2026-12-19T14:36:06.254Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -108,9 +108,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "5k4THMIqi5M",
+      "title": "LIVE: ABC News Live - Saturday, December 19",
+      "thumbnail": "https://i.ytimg.com/vi/5k4THMIqi5M/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -147,9 +147,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "f2cNA8M6oos",
-      "title": "Mornings with Jones & Melbourne | Saturday 19 December",
-      "thumbnail": "https://i.ytimg.com/vi/f2cNA8M6oos/hqdefault.jpg"
+      "videoId": "siU-aSSqtJk",
+      "title": "Protesters gather in Paris as 70,000 officers deployed across France",
+      "thumbnail": "https://i.ytimg.com/vi/siU-aSSqtJk/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -183,9 +183,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "QB5BNdBFujE",
-      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
-      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
+      "videoId": "GwR_81WbYxg",
+      "title": "Trump Threatens to Withdraw Troops From Korea |  Bloomberg This Weekend: Dec 19, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/GwR_81WbYxg/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -252,7 +252,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-19T08:32:49.193Z",
+      "at": "2026-12-19T14:36:06.254Z",
       "checked": 33,
       "errors": 0
     }
