@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:42:36.410Z",
+  "generatedAt": "2026-12-20T15:52:49.067Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -27,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "KB_M9_X-6o4",
+      "title": "WATCH LIVE: TPUSA hosts final day of AmericaFest",
+      "thumbnail": "https://i.ytimg.com/vi/KB_M9_X-6o4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -62,7 +62,10 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": false
+      "live": true,
+      "videoId": "l9rZD-aP7M4",
+      "title": "LIVE: AmFest Day 4 - Erika Kirk, Spencer Pratt, TPUSA Faith & more!",
+      "thumbnail": "https://i.ytimg.com/vi/l9rZD-aP7M4/hqdefault.jpg"
     },
     {
       "id": "insideedition",
@@ -92,7 +95,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "ndOTAWsApD0",
+      "title": "LIVE: SpaceX Starship Flight 16 launch",
+      "thumbnail": "https://i.ytimg.com/vi/ndOTAWsApD0/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -108,9 +114,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "qUvncs30-Hs",
+      "title": "LIVE: ABC News Live - Sunday, December 20",
+      "thumbnail": "https://i.ytimg.com/vi/qUvncs30-Hs/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -183,9 +189,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "QB5BNdBFujE",
-      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
-      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
+      "videoId": "XxBKJB_8kYc",
+      "title": "Commerce and Treasury Secretaries Feud Over Chip Exports |  Bloomberg This Weekend: Dec 20, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/XxBKJB_8kYc/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -252,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-20T10:42:36.410Z",
+      "at": "2026-12-20T15:52:49.067Z",
       "checked": 33,
       "errors": 0
     }
