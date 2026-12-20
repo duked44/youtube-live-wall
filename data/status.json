@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-19T21:46:04.728Z",
+  "generatedAt": "2026-12-20T00:09:33.534Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "32MUTVu8UfI",
-      "title": "Israel Anti-Government Protests - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/32MUTVu8UfI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
@@ -114,9 +111,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "5k4THMIqi5M",
-      "title": "LIVE: ABC News Live - Saturday, December 19",
-      "thumbnail": "https://i.ytimg.com/vi/5k4THMIqi5M/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -239,10 +236,7 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": true,
-      "videoId": "5dN-j65cMn4",
-      "title": "Vancouver Whitecaps victory parade after 1st MLS Cup win | LIVE",
-      "thumbnail": "https://i.ytimg.com/vi/5dN-j65cMn4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cna",
@@ -261,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-19T21:46:04.728Z",
+      "at": "2026-12-20T00:09:33.534Z",
       "checked": 33,
       "errors": 0
     }
