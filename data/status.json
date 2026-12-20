@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:09:33.534Z",
+  "generatedAt": "2026-12-20T05:00:23.173Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,10 +11,7 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": true,
-      "videoId": "J1UZ77TMeik",
-      "title": "LIVE: JD Vance, Spencer Pratt, Riley Gaines, And Others Address TPUSA's AmericaFest Day 3",
-      "thumbnail": "https://i.ytimg.com/vi/J1UZ77TMeik/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cspan",
@@ -27,9 +24,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "Un8KiUeTOpI",
-      "title": "WATCH: Turning Point USA hosts the third day of its annual AmericaFest",
-      "thumbnail": "https://i.ytimg.com/vi/Un8KiUeTOpI/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -62,10 +59,7 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": true,
-      "videoId": "e0tMCjhmdE8",
-      "title": "LIVE: AmFest Day 3 - VP JD Vance, Rep. Brandon Gill, Spencer Pratt, Jesse Watters, and more!",
-      "thumbnail": "https://i.ytimg.com/vi/e0tMCjhmdE8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "insideedition",
@@ -101,10 +95,7 @@
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "hOf3Lsp932w",
-      "title": "LIVE: Protesters rally against ICE at LAX airport",
-      "thumbnail": "https://i.ytimg.com/vi/hOf3Lsp932w/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
@@ -221,10 +212,7 @@
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "channel4news",
@@ -255,7 +243,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-20T00:09:33.534Z",
+      "at": "2026-12-20T05:00:23.173Z",
       "checked": 33,
       "errors": 0
     }
