@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:52:49.067Z",
+  "generatedAt": "2026-12-20T19:43:47.833Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -27,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "KB_M9_X-6o4",
-      "title": "WATCH LIVE: TPUSA hosts final day of AmericaFest",
-      "thumbnail": "https://i.ytimg.com/vi/KB_M9_X-6o4/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -62,10 +62,7 @@
       "id": "turningpointusa",
       "name": "Turning Point USA",
       "channelId": "UCVrK_pMRp_q8IelpfUCTGLQ",
-      "live": true,
-      "videoId": "l9rZD-aP7M4",
-      "title": "LIVE: AmFest Day 4 - Erika Kirk, Spencer Pratt, TPUSA Faith & more!",
-      "thumbnail": "https://i.ytimg.com/vi/l9rZD-aP7M4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "insideedition",
@@ -189,9 +186,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "XxBKJB_8kYc",
-      "title": "Commerce and Treasury Secretaries Feud Over Chip Exports |  Bloomberg This Weekend: Dec 20, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/XxBKJB_8kYc/hqdefault.jpg"
+      "videoId": "QB5BNdBFujE",
+      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
+      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -258,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-20T15:52:49.067Z",
+      "at": "2026-12-20T19:43:47.833Z",
       "checked": 33,
       "errors": 0
     }
