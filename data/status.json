@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:43:47.833Z",
+  "generatedAt": "2026-12-20T22:53:48.799Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,10 +11,7 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": true,
-      "videoId": "vYDqTJJf4No",
-      "title": "LIVE: Turning Point USA Holds Day 4 Of AmericaFest 2026 In Phoenix, Arizona",
-      "thumbnail": "https://i.ytimg.com/vi/vYDqTJJf4No/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cspan",
@@ -92,10 +89,7 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "ndOTAWsApD0",
-      "title": "LIVE: SpaceX Starship Flight 16 launch",
-      "thumbnail": "https://i.ytimg.com/vi/ndOTAWsApD0/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
@@ -255,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-20T19:43:47.833Z",
+      "at": "2026-12-20T22:53:48.799Z",
       "checked": 33,
       "errors": 0
     }
