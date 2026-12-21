@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T22:53:48.799Z",
+  "generatedAt": "2026-12-21T01:47:51.489Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -249,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-20T22:53:48.799Z",
+      "at": "2026-12-21T01:47:51.489Z",
       "checked": 33,
       "errors": 0
     }
