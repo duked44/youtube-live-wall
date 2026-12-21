@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:58:08.127Z",
+  "generatedAt": "2026-12-21T17:47:45.585Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,7 +11,10 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": false
+      "live": true,
+      "videoId": "0o0S1TA6PBU",
+      "title": "LIVE: Congress Holds Final Session Of The Republican Majority",
+      "thumbnail": "https://i.ytimg.com/vi/0o0S1TA6PBU/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -32,7 +35,10 @@
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": false
+      "live": true,
+      "videoId": "QWZqgSCHfHQ",
+      "title": "Track Santa’s Christmas Journey With NORAD: Watch Live",
+      "thumbnail": "https://i.ytimg.com/vi/QWZqgSCHfHQ/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -90,39 +96,45 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "z3KvSexD1iU",
-      "title": "LIVE: Pope Leo XIV delivers annual Christmas address to Vatican officials",
-      "thumbnail": "https://i.ytimg.com/vi/z3KvSexD1iU/hqdefault.jpg"
+      "videoId": "_TMsMVbmyYM",
+      "title": "LIVE: NASA hold a press conference about the moon base",
+      "thumbnail": "https://i.ytimg.com/vi/_TMsMVbmyYM/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "XUvUgL9HDuI",
+      "title": "LIVE: Vessel traffic in Strait of Hormuz",
+      "thumbnail": "https://i.ytimg.com/vi/XUvUgL9HDuI/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "sBFsMeRgmgg",
+      "title": "LIVE: ABC News Live - Monday, December 21",
+      "thumbnail": "https://i.ytimg.com/vi/sBFsMeRgmgg/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "UcCVR3sMY24",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/UcCVR3sMY24/hqdefault.jpg"
+      "videoId": "AeOUDFwDesE",
+      "title": "LIVE: NBC News NOW - Dec. 21",
+      "thumbnail": "https://i.ytimg.com/vi/AeOUDFwDesE/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": false
+      "live": true,
+      "videoId": "x428c8NKic8",
+      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/x428c8NKic8/hqdefault.jpg"
     },
     {
       "id": "cnn",
@@ -144,9 +156,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "gcZrNJfKX2g",
-      "title": "Singer Frankie Valli has died at the age of 92 | Mornings",
-      "thumbnail": "https://i.ytimg.com/vi/gcZrNJfKX2g/hqdefault.jpg"
+      "videoId": "Jqrt7yuA6yg",
+      "title": "Joanne Young's ex-husband jailed for drugging and raping his wife and inviting men to abuse her",
+      "thumbnail": "https://i.ytimg.com/vi/Jqrt7yuA6yg/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -197,7 +209,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "ejOgA_V4hOw",
+      "title": "WATCH LIVE: House expected to vote on AI chip export limits passed by the Senate",
+      "thumbnail": "https://i.ytimg.com/vi/ejOgA_V4hOw/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -244,12 +259,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 6,
-      "channelChecks": 198,
+      "runs": 5,
+      "channelChecks": 165,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-21T07:58:08.127Z",
+      "at": "2026-12-21T17:47:45.585Z",
       "checked": 33,
       "errors": 0
     }
