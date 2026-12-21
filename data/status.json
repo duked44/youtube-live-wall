@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:47:51.489Z",
+  "generatedAt": "2026-12-21T07:58:08.127Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -89,25 +89,25 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "z3KvSexD1iU",
+      "title": "LIVE: Pope Leo XIV delivers annual Christmas address to Vatican officials",
+      "thumbnail": "https://i.ytimg.com/vi/z3KvSexD1iU/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "hOf3Lsp932w",
-      "title": "LIVE: Protesters rally against ICE at LAX airport",
-      "thumbnail": "https://i.ytimg.com/vi/hOf3Lsp932w/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "qUvncs30-Hs",
-      "title": "LIVE: ABC News Live - Sunday, December 20",
-      "thumbnail": "https://i.ytimg.com/vi/qUvncs30-Hs/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -144,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "gcZrNJfKX2g",
+      "title": "Singer Frankie Valli has died at the age of 92 | Mornings",
+      "thumbnail": "https://i.ytimg.com/vi/gcZrNJfKX2g/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -249,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-21T01:47:51.489Z",
+      "at": "2026-12-21T07:58:08.127Z",
       "checked": 33,
       "errors": 0
     }
