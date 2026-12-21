@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:47:45.585Z",
+  "generatedAt": "2026-12-21T23:50:40.443Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,10 +11,7 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": true,
-      "videoId": "0o0S1TA6PBU",
-      "title": "LIVE: Congress Holds Final Session Of The Republican Majority",
-      "thumbnail": "https://i.ytimg.com/vi/0o0S1TA6PBU/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cspan",
@@ -96,9 +93,9 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "_TMsMVbmyYM",
-      "title": "LIVE: NASA hold a press conference about the moon base",
-      "thumbnail": "https://i.ytimg.com/vi/_TMsMVbmyYM/hqdefault.jpg"
+      "videoId": "DWlRPs8MSBM",
+      "title": "LIVE: SpaceX Starship Flight 16 launch",
+      "thumbnail": "https://i.ytimg.com/vi/DWlRPs8MSBM/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -123,9 +120,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "AeOUDFwDesE",
+      "videoId": "_pHI24HBdMQ",
       "title": "LIVE: NBC News NOW - Dec. 21",
-      "thumbnail": "https://i.ytimg.com/vi/AeOUDFwDesE/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/_pHI24HBdMQ/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -156,9 +153,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "Jqrt7yuA6yg",
-      "title": "Joanne Young's ex-husband jailed for drugging and raping his wife and inviting men to abuse her",
-      "thumbnail": "https://i.ytimg.com/vi/Jqrt7yuA6yg/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -210,9 +207,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "ejOgA_V4hOw",
-      "title": "WATCH LIVE: House expected to vote on AI chip export limits passed by the Senate",
-      "thumbnail": "https://i.ytimg.com/vi/ejOgA_V4hOw/hqdefault.jpg"
+      "videoId": "EzMEY0xBm3k",
+      "title": "PBS News Hour live episode, Dec. 21, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/EzMEY0xBm3k/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -224,7 +221,10 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "o0DoO5ADNcI",
+      "title": "LIVE: Dec. 21— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/o0DoO5ADNcI/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -259,12 +259,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 5,
-      "channelChecks": 165,
+      "runs": 4,
+      "channelChecks": 132,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-21T17:47:45.585Z",
+      "at": "2026-12-21T23:50:40.443Z",
       "checked": 33,
       "errors": 0
     }
