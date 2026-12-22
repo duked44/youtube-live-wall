@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:50:40.443Z",
+  "generatedAt": "2026-12-22T04:34:11.143Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -111,9 +111,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "sBFsMeRgmgg",
-      "title": "LIVE: ABC News Live - Monday, December 21",
-      "thumbnail": "https://i.ytimg.com/vi/sBFsMeRgmgg/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -121,17 +121,14 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "_pHI24HBdMQ",
-      "title": "LIVE: NBC News NOW - Dec. 21",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/_pHI24HBdMQ/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
-      "live": true,
-      "videoId": "x428c8NKic8",
-      "title": "LIVE: Breaking News and Top Stories on CBS News 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/x428c8NKic8/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cnn",
@@ -207,9 +204,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "EzMEY0xBm3k",
-      "title": "PBS News Hour live episode, Dec. 21, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/EzMEY0xBm3k/hqdefault.jpg"
+      "videoId": "CQ6sXahVl_4",
+      "title": "WATCH LIVE: SpaceX attempts Starship launch after fuel leak stopped earlier countdown",
+      "thumbnail": "https://i.ytimg.com/vi/CQ6sXahVl_4/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -221,10 +218,7 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "o0DoO5ADNcI",
-      "title": "LIVE: Dec. 21— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/o0DoO5ADNcI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -264,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-21T23:50:40.443Z",
+      "at": "2026-12-22T04:34:11.143Z",
       "checked": 33,
       "errors": 0
     }
