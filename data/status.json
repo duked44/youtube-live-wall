@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-22T12:02:59.024Z",
+  "generatedAt": "2026-12-22T19:13:05.489Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "qPeSCFdmfmg",
+      "title": "SpaceX Starship Return and Catch - LIVE Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/qPeSCFdmfmg/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
@@ -33,9 +36,9 @@
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
       "live": true,
-      "videoId": "QWZqgSCHfHQ",
-      "title": "Track Santa’s Christmas Journey With NORAD: Watch Live",
-      "thumbnail": "https://i.ytimg.com/vi/QWZqgSCHfHQ/hqdefault.jpg"
+      "videoId": "r0VQJGI_F64",
+      "title": "Trump Meets New Israeli Prime Minister Eisenkot in Mar-a-Lago | Watch Live",
+      "thumbnail": "https://i.ytimg.com/vi/r0VQJGI_F64/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -93,9 +96,9 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "DWlRPs8MSBM",
-      "title": "LIVE: SpaceX Starship Flight 16 launch",
-      "thumbnail": "https://i.ytimg.com/vi/DWlRPs8MSBM/hqdefault.jpg"
+      "videoId": "N9-_GODRAdE",
+      "title": "LIVE: SpaceX attempts to catch Starship Flight 16 on return from space",
+      "thumbnail": "https://i.ytimg.com/vi/N9-_GODRAdE/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -147,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "piM3nXaePxE",
+      "title": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch'",
+      "thumbnail": "https://i.ytimg.com/vi/piM3nXaePxE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -200,22 +203,25 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "CQ6sXahVl_4",
-      "title": "WATCH LIVE: SpaceX attempts Starship launch after fuel leak stopped earlier countdown",
-      "thumbnail": "https://i.ytimg.com/vi/CQ6sXahVl_4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": false
+      "live": true,
+      "videoId": "viUfIj7Gao8",
+      "title": "Can US-Israel relations survive Netanyahu's bitter exit? Debate with Jonathan Conricus | Prove It!",
+      "thumbnail": "https://i.ytimg.com/vi/viUfIj7Gao8/hqdefault.jpg"
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "lk6POow0IsM",
+      "title": "LIVE: Dec. 22— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/lk6POow0IsM/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -255,7 +261,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-22T12:02:59.024Z",
+      "at": "2026-12-22T19:13:05.489Z",
       "checked": 33,
       "errors": 0
     }
