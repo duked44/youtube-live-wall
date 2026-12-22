@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T04:34:11.143Z",
+  "generatedAt": "2026-12-22T12:02:59.024Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -101,28 +101,25 @@
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "XUvUgL9HDuI",
-      "title": "LIVE: Vessel traffic in Strait of Hormuz",
-      "thumbnail": "https://i.ytimg.com/vi/XUvUgL9HDuI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "OZ1osDTT_N4",
+      "title": "LIVE: ABC News Live - Tuesday, December 22",
+      "thumbnail": "https://i.ytimg.com/vi/OZ1osDTT_N4/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "_pHI24HBdMQ",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/_pHI24HBdMQ/hqdefault.jpg"
+      "videoId": "k0GEj6r44RI",
+      "title": "LIVE: NBC News NOW - Dec. 22",
+      "thumbnail": "https://i.ytimg.com/vi/k0GEj6r44RI/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -258,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-22T04:34:11.143Z",
+      "at": "2026-12-22T12:02:59.024Z",
       "checked": 33,
       "errors": 0
     }
