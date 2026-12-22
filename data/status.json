@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-22T19:13:05.489Z",
+  "generatedAt": "2026-12-22T23:52:15.087Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "qPeSCFdmfmg",
-      "title": "SpaceX Starship Return and Catch - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/qPeSCFdmfmg/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
@@ -36,9 +33,9 @@
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
       "live": true,
-      "videoId": "r0VQJGI_F64",
-      "title": "Trump Meets New Israeli Prime Minister Eisenkot in Mar-a-Lago | Watch Live",
-      "thumbnail": "https://i.ytimg.com/vi/r0VQJGI_F64/hqdefault.jpg"
+      "videoId": "QWZqgSCHfHQ",
+      "title": "Track Santa’s Christmas Journey With NORAD: Watch Live",
+      "thumbnail": "https://i.ytimg.com/vi/QWZqgSCHfHQ/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -95,10 +92,7 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "N9-_GODRAdE",
-      "title": "LIVE: SpaceX attempts to catch Starship Flight 16 on return from space",
-      "thumbnail": "https://i.ytimg.com/vi/N9-_GODRAdE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
@@ -120,9 +114,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "k0GEj6r44RI",
+      "videoId": "wlAikcwiWX4",
       "title": "LIVE: NBC News NOW - Dec. 22",
-      "thumbnail": "https://i.ytimg.com/vi/k0GEj6r44RI/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/wlAikcwiWX4/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -150,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "piM3nXaePxE",
-      "title": "SpaceX attempts to catch Starship rocket and complete world's first 'double catch'",
-      "thumbnail": "https://i.ytimg.com/vi/piM3nXaePxE/hqdefault.jpg"
+      "videoId": "uMdQ5LaSpHc",
+      "title": "Trump meets Israel's new prime minister for first time | Full Sky News coverage",
+      "thumbnail": "https://i.ytimg.com/vi/uMdQ5LaSpHc/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -203,16 +197,19 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "Mn_5jNCkyws",
+      "title": "PBS News Hour live episode, Dec. 22, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/Mn_5jNCkyws/hqdefault.jpg"
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
       "live": true,
-      "videoId": "viUfIj7Gao8",
-      "title": "Can US-Israel relations survive Netanyahu's bitter exit? Debate with Jonathan Conricus | Prove It!",
-      "thumbnail": "https://i.ytimg.com/vi/viUfIj7Gao8/hqdefault.jpg"
+      "videoId": "lA74Rac1ldE",
+      "title": "Why Dogs Are Replacing Kids for Millennials | Hot Take with Jesse Weber",
+      "thumbnail": "https://i.ytimg.com/vi/lA74Rac1ldE/hqdefault.jpg"
     },
     {
       "id": "scrippsnews",
@@ -261,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-22T19:13:05.489Z",
+      "at": "2026-12-22T23:52:15.087Z",
       "checked": 33,
       "errors": 0
     }
