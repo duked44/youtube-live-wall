@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:52:15.087Z",
+  "generatedAt": "2026-12-23T04:10:06.657Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -92,7 +92,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "emvsUvWONmA",
+      "title": "LIVE: Philippine Congress votes on Vicente Sotto III’s nomination for vice president",
+      "thumbnail": "https://i.ytimg.com/vi/emvsUvWONmA/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -105,9 +108,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "OZ1osDTT_N4",
-      "title": "LIVE: ABC News Live - Tuesday, December 22",
-      "thumbnail": "https://i.ytimg.com/vi/OZ1osDTT_N4/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -115,7 +118,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "wlAikcwiWX4",
-      "title": "LIVE: NBC News NOW - Dec. 22",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/wlAikcwiWX4/hqdefault.jpg"
     },
     {
@@ -181,7 +184,7 @@
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
       "videoId": "QB5BNdBFujE",
-      "title": "Howard Lutnick Hearing | Bloomberg Business News Live",
+      "title": "Bloomberg Business News Live",
       "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
     },
     {
@@ -197,28 +200,19 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "Mn_5jNCkyws",
-      "title": "PBS News Hour live episode, Dec. 22, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/Mn_5jNCkyws/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": true,
-      "videoId": "lA74Rac1ldE",
-      "title": "Why Dogs Are Replacing Kids for Millennials | Hot Take with Jesse Weber",
-      "thumbnail": "https://i.ytimg.com/vi/lA74Rac1ldE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "lk6POow0IsM",
-      "title": "LIVE: Dec. 22— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/lk6POow0IsM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -253,12 +247,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 4,
-      "channelChecks": 132,
+      "runs": 5,
+      "channelChecks": 165,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-22T23:52:15.087Z",
+      "at": "2026-12-23T04:10:06.657Z",
       "checked": 33,
       "errors": 0
     }
