@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:00:19.166Z",
+  "generatedAt": "2026-12-24T10:06:11.733Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -93,24 +93,27 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "SO4s1zm-vRI",
-      "title": "LIVE: Taiwan conducts live-fire military drills",
-      "thumbnail": "https://i.ytimg.com/vi/SO4s1zm-vRI/hqdefault.jpg"
+      "videoId": "U8La1qv4UOk",
+      "title": "Santa tracker 2026 LIVE: NORAD tracks Santa on Christmas Eve",
+      "thumbnail": "https://i.ytimg.com/vi/U8La1qv4UOk/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "SwcsQvdONYs",
+      "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
+      "thumbnail": "https://i.ytimg.com/vi/SwcsQvdONYs/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "zvYpYcrQAqY",
-      "title": "LIVE: ABC News Live - Wednesday, December 23",
-      "thumbnail": "https://i.ytimg.com/vi/zvYpYcrQAqY/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -252,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-24T03:00:19.166Z",
+      "at": "2026-12-24T10:06:11.733Z",
       "checked": 33,
       "errors": 0
     }
