@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:06:11.733Z",
+  "generatedAt": "2026-12-24T17:14:26.163Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,7 +11,10 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": false
+      "live": true,
+      "videoId": "ZWhuBKUgwO4",
+      "title": "LIVE: NORAD Tracks Santa Claus As He Delivers Presents Across The World",
+      "thumbnail": "https://i.ytimg.com/vi/ZWhuBKUgwO4/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -24,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "kBs0J-slO7o",
+      "title": "WATCH LIVE: NORAD tracks Santa’s flight around the world",
+      "thumbnail": "https://i.ytimg.com/vi/kBs0J-slO7o/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -34,7 +37,7 @@
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
       "live": true,
       "videoId": "QWZqgSCHfHQ",
-      "title": "Track Santa’s Christmas Journey With NORAD: Watch Live",
+      "title": "NORAD's Santa Tracker: Watch Santa’s Christmas Journey Across the Globe",
       "thumbnail": "https://i.ytimg.com/vi/QWZqgSCHfHQ/hqdefault.jpg"
     },
     {
@@ -94,7 +97,7 @@
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
       "videoId": "U8La1qv4UOk",
-      "title": "Santa tracker 2026 LIVE: NORAD tracks Santa on Christmas Eve",
+      "title": "NORAD Santa tracker 2026: LIVE tracking of Santa on Christmas Eve",
       "thumbnail": "https://i.ytimg.com/vi/U8La1qv4UOk/hqdefault.jpg"
     },
     {
@@ -102,27 +105,27 @@
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "SwcsQvdONYs",
-      "title": "LIVE: Latin Patriarch of Jerusalem arrives in Bethlehem's Manger Square",
-      "thumbnail": "https://i.ytimg.com/vi/SwcsQvdONYs/hqdefault.jpg"
+      "videoId": "prlMmN_7aIo",
+      "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
+      "thumbnail": "https://i.ytimg.com/vi/prlMmN_7aIo/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "Cs7bq7NpGUU",
+      "title": "NORAD's Santa Tracker follows St. Nick's Christmas flight",
+      "thumbnail": "https://i.ytimg.com/vi/Cs7bq7NpGUU/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "GjyqH4l9f0o",
-      "title": "LIVE: NBC News NOW - Dec. 23",
-      "thumbnail": "https://i.ytimg.com/vi/GjyqH4l9f0o/hqdefault.jpg"
+      "videoId": "k54oR7xMh8w",
+      "title": "LIVE: NBC News NOW - Dec. 24",
+      "thumbnail": "https://i.ytimg.com/vi/k54oR7xMh8w/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -150,9 +153,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "MgQ9VCMivtM",
+      "title": "Santa tracker live Christmas 2026 | Track Santa's flight around the world",
+      "thumbnail": "https://i.ytimg.com/vi/MgQ9VCMivtM/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -255,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-24T10:06:11.733Z",
+      "at": "2026-12-24T17:14:26.163Z",
       "checked": 33,
       "errors": 0
     }
