@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T09:22:04.599Z",
+  "generatedAt": "2026-12-25T16:43:53.338Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -32,10 +32,7 @@
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": true,
-      "videoId": "QWZqgSCHfHQ",
-      "title": "NORAD's Santa Tracker: Watch Santa’s Christmas Journey Across the Globe",
-      "thumbnail": "https://i.ytimg.com/vi/QWZqgSCHfHQ/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "livenowfromfox",
@@ -92,37 +89,34 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "BUjWq63U01Y",
-      "title": "LIVE: Pope Leo XIV presides over Christmas Day Mass",
-      "thumbnail": "https://i.ytimg.com/vi/BUjWq63U01Y/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "ObvaGVi4lZA",
-      "title": "LIVE: Pope delivers Christmas Day message from Vatican",
-      "thumbnail": "https://i.ytimg.com/vi/ObvaGVi4lZA/hqdefault.jpg"
+      "videoId": "1ebG5KOXXPI",
+      "title": "LIVE: Nativity Church and Manger Square in Bethlehem",
+      "thumbnail": "https://i.ytimg.com/vi/1ebG5KOXXPI/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "Q9vXf6nrk3k",
-      "title": "NORAD Santa tracker for Christmas 2026: Watch Santa Live",
-      "thumbnail": "https://i.ytimg.com/vi/Q9vXf6nrk3k/hqdefault.jpg"
+      "videoId": "WcRSYQe81xw",
+      "title": "LIVE: ABC News Live - Friday, December 25",
+      "thumbnail": "https://i.ytimg.com/vi/WcRSYQe81xw/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "UPEbQPRHpOs",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/UPEbQPRHpOs/hqdefault.jpg"
+      "videoId": "2u1tIBwoSN0",
+      "title": "LIVE: NBC News NOW - Dec. 25",
+      "thumbnail": "https://i.ytimg.com/vi/2u1tIBwoSN0/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -150,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "Zq4UnBmQ5ZU",
-      "title": "Pope Leo XIV leads Christmas mass at the Vatican | In full",
-      "thumbnail": "https://i.ytimg.com/vi/Zq4UnBmQ5ZU/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -255,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-25T09:22:04.599Z",
+      "at": "2026-12-25T16:43:53.338Z",
       "checked": 33,
       "errors": 0
     }
