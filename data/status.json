@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:26:21.830Z",
+  "generatedAt": "2026-12-25T09:22:04.599Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -11,10 +11,7 @@
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
-      "live": true,
-      "videoId": "ZWhuBKUgwO4",
-      "title": "LIVE: NORAD Tracks Santa Claus As He Delivers Presents Across The World",
-      "thumbnail": "https://i.ytimg.com/vi/ZWhuBKUgwO4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cspan",
@@ -96,18 +93,18 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "U8La1qv4UOk",
-      "title": "NORAD Santa tracker 2026: LIVE tracking of Santa on Christmas Eve",
-      "thumbnail": "https://i.ytimg.com/vi/U8La1qv4UOk/hqdefault.jpg"
+      "videoId": "BUjWq63U01Y",
+      "title": "LIVE: Pope Leo XIV presides over Christmas Day Mass",
+      "thumbnail": "https://i.ytimg.com/vi/BUjWq63U01Y/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "prlMmN_7aIo",
-      "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
-      "thumbnail": "https://i.ytimg.com/vi/prlMmN_7aIo/hqdefault.jpg"
+      "videoId": "ObvaGVi4lZA",
+      "title": "LIVE: Pope delivers Christmas Day message from Vatican",
+      "thumbnail": "https://i.ytimg.com/vi/ObvaGVi4lZA/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -124,7 +121,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "UPEbQPRHpOs",
-      "title": "LIVE: NBC News NOW - Dec. 24",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/UPEbQPRHpOs/hqdefault.jpg"
     },
     {
@@ -153,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "MgQ9VCMivtM",
-      "title": "Santa tracker live Christmas 2026 | Track Santa's flight around the world",
-      "thumbnail": "https://i.ytimg.com/vi/MgQ9VCMivtM/hqdefault.jpg"
+      "videoId": "Zq4UnBmQ5ZU",
+      "title": "Pope Leo XIV leads Christmas mass at the Vatican | In full",
+      "thumbnail": "https://i.ytimg.com/vi/Zq4UnBmQ5ZU/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -258,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-25T02:26:21.830Z",
+      "at": "2026-12-25T09:22:04.599Z",
       "checked": 33,
       "errors": 0
     }
