@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:01:50.285Z",
+  "generatedAt": "2026-12-25T02:26:21.830Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -27,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "FaN5MYUi3P4",
-      "title": "WATCH LIVE: Pope Leo XIV presides over Christmas Eve Mass at Vatican",
-      "thumbnail": "https://i.ytimg.com/vi/FaN5MYUi3P4/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -105,9 +105,9 @@
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "QVwvHW9H6Ew",
-      "title": "LIVE: Pope Leo celebrates Christmas Eve Mass",
-      "thumbnail": "https://i.ytimg.com/vi/QVwvHW9H6Ew/hqdefault.jpg"
+      "videoId": "prlMmN_7aIo",
+      "title": "LIVE: NORAD tracks Santa Claus 🎅🛷",
+      "thumbnail": "https://i.ytimg.com/vi/prlMmN_7aIo/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -123,9 +123,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "k54oR7xMh8w",
+      "videoId": "UPEbQPRHpOs",
       "title": "LIVE: NBC News NOW - Dec. 24",
-      "thumbnail": "https://i.ytimg.com/vi/k54oR7xMh8w/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/UPEbQPRHpOs/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -206,10 +206,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "C3if0MKw6S4",
-      "title": "PBS News Hour live episode, Dec. 24, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/C3if0MKw6S4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -261,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-24T22:01:50.285Z",
+      "at": "2026-12-25T02:26:21.830Z",
       "checked": 33,
       "errors": 0
     }
