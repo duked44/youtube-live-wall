@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:04:51.752Z",
+  "generatedAt": "2026-12-26T22:45:21.133Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -7,7 +7,7 @@
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
       "live": true,
       "videoId": "NFAMts2h39I",
-      "title": "Will the U.S. Attack Cuba? - LIVE Breaking News Coverage",
+      "title": "Israel Anti-Government Protests - LIVE Breaking News Coverage",
       "thumbnail": "https://i.ytimg.com/vi/NFAMts2h39I/hqdefault.jpg"
     },
     {
@@ -105,9 +105,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "J_mfgc30vzo",
-      "title": "LIVE: ABC News Live - Saturday, December 26",
-      "thumbnail": "https://i.ytimg.com/vi/J_mfgc30vzo/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -180,9 +180,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "cJTceLgZSyU",
-      "title": "An American Pope, Global Chip Race with China, |  Bloomberg This Weekend: Dec 26, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/cJTceLgZSyU/hqdefault.jpg"
+      "videoId": "QB5BNdBFujE",
+      "title": "Bloomberg Business News Live",
+      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -249,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-26T19:04:51.752Z",
+      "at": "2026-12-26T22:45:21.133Z",
       "checked": 33,
       "errors": 0
     }
