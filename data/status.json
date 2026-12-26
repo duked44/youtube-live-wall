@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-26T14:33:30.674Z",
+  "generatedAt": "2026-12-26T19:04:51.752Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "NFAMts2h39I",
+      "title": "Will the U.S. Attack Cuba? - LIVE Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/NFAMts2h39I/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
@@ -246,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-26T14:33:30.674Z",
+      "at": "2026-12-26T19:04:51.752Z",
       "checked": 33,
       "errors": 0
     }
