@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:39:51.062Z",
+  "generatedAt": "2026-12-26T01:47:31.222Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -105,18 +105,18 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "WcRSYQe81xw",
-      "title": "LIVE: ABC News Live - Friday, December 25",
-      "thumbnail": "https://i.ytimg.com/vi/WcRSYQe81xw/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "2u1tIBwoSN0",
+      "videoId": "NgpfFUWr7Z0",
       "title": "LIVE: NBC News NOW - Dec. 25",
-      "thumbnail": "https://i.ytimg.com/vi/2u1tIBwoSN0/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/NgpfFUWr7Z0/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -249,7 +249,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-25T21:39:51.062Z",
+      "at": "2026-12-26T01:47:31.222Z",
       "checked": 33,
       "errors": 0
     }
