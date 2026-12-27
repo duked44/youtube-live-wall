@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:02:07.467Z",
+  "generatedAt": "2026-12-27T23:43:49.313Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -102,9 +102,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "YQ-cupypcSg",
-      "title": "LIVE: ABC News Live - Sunday, December 27",
-      "thumbnail": "https://i.ytimg.com/vi/YQ-cupypcSg/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -246,7 +246,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-27T20:02:07.467Z",
+      "at": "2026-12-27T23:43:49.313Z",
       "checked": 33,
       "errors": 0
     }
