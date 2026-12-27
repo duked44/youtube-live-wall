@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-26T22:45:21.133Z",
+  "generatedAt": "2026-12-27T01:59:00.982Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "NFAMts2h39I",
-      "title": "Israel Anti-Government Protests - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/NFAMts2h39I/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
@@ -249,7 +246,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-26T22:45:21.133Z",
+      "at": "2026-12-27T01:59:00.982Z",
       "checked": 33,
       "errors": 0
     }
