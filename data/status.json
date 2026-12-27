@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:59:00.982Z",
+  "generatedAt": "2026-12-27T08:38:09.674Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -141,9 +141,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "Rj-D_XOOZl4",
+      "title": "Protests erupt in Israel with at least 74 injured | Mornings with Mhari Aurora",
+      "thumbnail": "https://i.ytimg.com/vi/Rj-D_XOOZl4/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -246,7 +246,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-27T01:59:00.982Z",
+      "at": "2026-12-27T08:38:09.674Z",
       "checked": 33,
       "errors": 0
     }
