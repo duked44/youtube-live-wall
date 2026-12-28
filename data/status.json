@@ -1,11 +1,14 @@
 {
-  "generatedAt": "2026-12-28T12:05:39.600Z",
+  "generatedAt": "2026-12-28T22:21:17.175Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "8ZMuxkTPnFM",
+      "title": "Live Updates on U.S. Attack on Cuba - Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/8ZMuxkTPnFM/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
@@ -45,9 +48,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "E1v4D7oC468",
-      "title": "Trump says US has carried out 'precision strike' on Cuba | BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/E1v4D7oC468/hqdefault.jpg"
+      "videoId": "-NabWfv-VdA",
+      "title": "Watch BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -89,19 +92,16 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "ts3oTDULoOE",
-      "title": "LIVE: Cuban airspace after US launches strikes on Cuba",
-      "thumbnail": "https://i.ytimg.com/vi/ts3oTDULoOE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "dW3lesPY9Wk",
-      "title": "LIVE: Havana port after US military strike",
-      "thumbnail": "https://i.ytimg.com/vi/dW3lesPY9Wk/hqdefault.jpg"
+      "videoId": "3GXTo0r0gc0",
+      "title": "LIVE: Artemis III moon rocket fueling test at Cape Canaveral",
+      "thumbnail": "https://i.ytimg.com/vi/3GXTo0r0gc0/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -118,7 +118,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "EwXNAwQ4c6k",
-      "title": "LIVE: U.S. launches ‘precision strikes’ against Cuba | NBC News NOW",
+      "title": "LIVE: NBC News NOW - Dec. 28",
       "thumbnail": "https://i.ytimg.com/vi/EwXNAwQ4c6k/hqdefault.jpg"
     },
     {
@@ -147,9 +147,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "eD7m8v-C-hI",
-      "title": "Crowds gather in Miami after US strike on Cuba",
-      "thumbnail": "https://i.ytimg.com/vi/eD7m8v-C-hI/hqdefault.jpg"
+      "videoId": "ZliGXASaLm0",
+      "title": "The Wrap | Monday 28 December",
+      "thumbnail": "https://i.ytimg.com/vi/ZliGXASaLm0/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -165,9 +165,9 @@
       "name": "DW News",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
       "live": true,
-      "videoId": "TynkoQxqiVo",
-      "title": "LIVE: World condemns US strikes on Cuba | DW News",
-      "thumbnail": "https://i.ytimg.com/vi/TynkoQxqiVo/hqdefault.jpg"
+      "videoId": "LuKwFajn37U",
+      "title": "DW News livestream | Headline news from around the world",
+      "thumbnail": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg"
     },
     {
       "id": "france24-en",
@@ -200,7 +200,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "ButcqJdjO9U",
+      "title": "PBS News Hour live episode, Dec. 28, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/ButcqJdjO9U/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -247,12 +250,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 5,
-      "channelChecks": 165,
+      "runs": 4,
+      "channelChecks": 132,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-28T12:05:39.600Z",
+      "at": "2026-12-28T22:21:17.175Z",
       "checked": 33,
       "errors": 0
     }
