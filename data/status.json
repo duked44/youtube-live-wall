@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:20:06.445Z",
+  "generatedAt": "2026-12-29T12:50:46.233Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -45,9 +45,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "-NabWfv-VdA",
-      "title": "Watch BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
+      "videoId": "3BOhYvwDJ6Y",
+      "title": "Cuban President Miguel Díaz-Canel joins protests after US air strikes on Havana | BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/3BOhYvwDJ6Y/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -89,34 +89,37 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "iae04YQQTTA",
+      "title": "LIVE: NASA conducts a spacewalk for repairs on International Space Station",
+      "thumbnail": "https://i.ytimg.com/vi/iae04YQQTTA/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "3GXTo0r0gc0",
-      "title": "LIVE: Artemis III moon rocket fueling test at Cape Canaveral",
-      "thumbnail": "https://i.ytimg.com/vi/3GXTo0r0gc0/hqdefault.jpg"
+      "videoId": "ZbrY3QWMi40",
+      "title": "LIVE: Astronauts spacewalk outside the ISS",
+      "thumbnail": "https://i.ytimg.com/vi/ZbrY3QWMi40/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "Cc3wriUG2w8",
+      "title": "LIVE: ABC News Live - Tuesday, December 29",
+      "thumbnail": "https://i.ytimg.com/vi/Cc3wriUG2w8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "HSplYUJSUqg",
-      "title": "LIVE: NBC News NOW - Dec. 28",
-      "thumbnail": "https://i.ytimg.com/vi/HSplYUJSUqg/hqdefault.jpg"
+      "videoId": "VfsWlxA6zs0",
+      "title": "LIVE: NBC News NOW - Dec. 29",
+      "thumbnail": "https://i.ytimg.com/vi/VfsWlxA6zs0/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -144,9 +147,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "NAia864b19M",
+      "title": "Live from Havana as world reacts to Trump's strikes on Cuba",
+      "thumbnail": "https://i.ytimg.com/vi/NAia864b19M/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -209,13 +212,19 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": false
+      "live": true,
+      "videoId": "VKTXhSKArqo",
+      "title": "LIVE: Dec. 29— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/VKTXhSKArqo/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "live": false
+      "live": true,
+      "videoId": "0EUeHpg3VdM",
+      "title": "Cop31 plenary continues following repeated delays - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -246,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-29T04:20:06.445Z",
+      "at": "2026-12-29T12:50:46.233Z",
       "checked": 33,
       "errors": 0
     }
