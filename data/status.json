@@ -1,14 +1,11 @@
 {
-  "generatedAt": "2026-12-28T22:21:17.175Z",
+  "generatedAt": "2026-12-29T04:20:06.445Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": true,
-      "videoId": "8ZMuxkTPnFM",
-      "title": "Live Updates on U.S. Attack on Cuba - Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/8ZMuxkTPnFM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "forbesbreakingnews",
@@ -108,18 +105,18 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "nvlsWI8ijjo",
-      "title": "LIVE: ABC News Live - Monday, December 28",
-      "thumbnail": "https://i.ytimg.com/vi/nvlsWI8ijjo/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "EwXNAwQ4c6k",
+      "videoId": "HSplYUJSUqg",
       "title": "LIVE: NBC News NOW - Dec. 28",
-      "thumbnail": "https://i.ytimg.com/vi/EwXNAwQ4c6k/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/HSplYUJSUqg/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -147,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "ZliGXASaLm0",
-      "title": "The Wrap | Monday 28 December",
-      "thumbnail": "https://i.ytimg.com/vi/ZliGXASaLm0/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -200,10 +197,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "ButcqJdjO9U",
-      "title": "PBS News Hour live episode, Dec. 28, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/ButcqJdjO9U/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -221,10 +215,7 @@
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "channel4news",
@@ -250,12 +241,12 @@
   ],
   "health": {
     "last24h": {
-      "runs": 4,
-      "channelChecks": 132,
+      "runs": 3,
+      "channelChecks": 99,
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-28T22:21:17.175Z",
+      "at": "2026-12-29T04:20:06.445Z",
       "checked": 33,
       "errors": 0
     }
