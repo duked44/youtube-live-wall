@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:29:32.679Z",
+  "generatedAt": "2026-12-30T22:23:29.470Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -98,10 +98,7 @@
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": true,
-      "videoId": "GCwSYilB7aE",
-      "title": "LIVE: Netanyahu speaks at Israel's Knesset",
-      "thumbnail": "https://i.ytimg.com/vi/GCwSYilB7aE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "abcnews",
@@ -147,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "Ghi1nQsWBkU",
+      "title": "The Wrap | Wednesday 30 December 2026",
+      "thumbnail": "https://i.ytimg.com/vi/Ghi1nQsWBkU/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -201,9 +198,9 @@
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
       "live": true,
-      "videoId": "1KkZwOw2DOc",
-      "title": "WATCH LIVE: Los Angeles officials give update on New Year’s Eve weather as powerful storm rolls in",
-      "thumbnail": "https://i.ytimg.com/vi/1KkZwOw2DOc/hqdefault.jpg"
+      "videoId": "wqPQnDh2_bo",
+      "title": "PBS News Hour live episode, Dec. 30, 2026",
+      "thumbnail": "https://i.ytimg.com/vi/wqPQnDh2_bo/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -239,10 +236,7 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": true,
-      "videoId": "Pvm2dBuiVnk",
-      "title": "Ontario Premier Doug Ford holds press conference alongside justice ministers | LIVE",
-      "thumbnail": "https://i.ytimg.com/vi/Pvm2dBuiVnk/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cna",
@@ -261,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-30T16:29:32.679Z",
+      "at": "2026-12-30T22:23:29.470Z",
       "checked": 33,
       "errors": 0
     }
