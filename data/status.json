@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:32:31.184Z",
+  "generatedAt": "2026-12-30T08:33:50.459Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -27,9 +27,9 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wmzQUvrJSMw",
-      "title": "WATCH LIVE: President Trump meets with leaders of the Shield of the Americas coalition",
-      "thumbnail": "https://i.ytimg.com/vi/wmzQUvrJSMw/hqdefault.jpg"
+      "videoId": "wcY4K5CNVx4",
+      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
+      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
     },
     {
       "id": "nypost",
@@ -105,9 +105,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "Cc3wriUG2w8",
-      "title": "LIVE: ABC News Live - Tuesday, December 29",
-      "thumbnail": "https://i.ytimg.com/vi/Cc3wriUG2w8/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -115,7 +115,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "gmSty9uJ7o4",
-      "title": "LIVE: NBC News NOW - Dec. 29",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/gmSty9uJ7o4/hqdefault.jpg"
     },
     {
@@ -129,27 +129,24 @@
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "15uLX8fxyfY",
-      "title": "Live: Trump hosts Shield of the Americas leaders",
-      "thumbnail": "https://i.ytimg.com/vi/15uLX8fxyfY/hqdefault.jpg"
+      "videoId": "yD2DZt0lq24",
+      "title": "Stream the best of CNN Originals 24/7",
+      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
     },
     {
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": true,
-      "videoId": "nBa4MoXubsc",
-      "title": "LIVE: Trump participates in 'Shield of the Americas' meeting following Cuba strike",
-      "thumbnail": "https://i.ytimg.com/vi/nBa4MoXubsc/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "W-5CBV07fOU",
+      "title": "Mornings | Wednesday 30 December",
+      "thumbnail": "https://i.ytimg.com/vi/W-5CBV07fOU/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -200,10 +197,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "Ycf778bz3_0",
-      "title": "WATCH LIVE: Trump hosts Shield of the Americas meeting at Mar-a-Lago following Cuba strikes",
-      "thumbnail": "https://i.ytimg.com/vi/Ycf778bz3_0/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -258,7 +252,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-30T01:32:31.184Z",
+      "at": "2026-12-30T08:33:50.459Z",
       "checked": 33,
       "errors": 0
     }
