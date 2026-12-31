@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:52:23.838Z",
+  "generatedAt": "2026-12-31T23:03:03.769Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -17,28 +17,19 @@
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
-      "live": true,
-      "videoId": "d75ORkJ_i8I",
-      "title": "Opening Day of 120th Congress - U.S. House of Representatives",
-      "thumbnail": "https://i.ytimg.com/vi/d75ORkJ_i8I/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "foxnews",
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
-      "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": true,
-      "videoId": "QbW2A2-xrHI",
-      "title": "Live: Countries Around the World Ring in New Years 2027",
-      "thumbnail": "https://i.ytimg.com/vi/QbW2A2-xrHI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "livenowfromfox",
@@ -50,10 +41,7 @@
       "id": "bbcnews",
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
-      "live": true,
-      "videoId": "70ht1k5KLXE",
-      "title": "LIVE: Japan welcomes 2027 after 'incredible' Sydney celebrations | BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/70ht1k5KLXE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "dailywire",
@@ -95,10 +83,7 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "O26kPgFLiSU",
-      "title": "India New Year 2027: LIVE countdown and celebrations in Mumbai",
-      "thumbnail": "https://i.ytimg.com/vi/O26kPgFLiSU/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
@@ -110,19 +95,13 @@
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
-      "live": true,
-      "videoId": "rUknNKg8M5M",
-      "title": "New Year's Eve Celebrations Around the World 2027",
-      "thumbnail": "https://i.ytimg.com/vi/rUknNKg8M5M/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
-      "live": true,
-      "videoId": "C-An91uPF3g",
-      "title": "LIVE: NBC News NOW - Dec. 31",
-      "thumbnail": "https://i.ytimg.com/vi/C-An91uPF3g/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cbsnews",
@@ -134,10 +113,7 @@
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
-      "live": true,
-      "videoId": "yD2DZt0lq24",
-      "title": "Stream the best of CNN Originals 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "msnow",
@@ -149,64 +125,43 @@
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
-      "live": true,
-      "videoId": "q4VMCe9NDug",
-      "title": "India rings in 2027 | Full New Year's fireworks coverage around the world",
-      "thumbnail": "https://i.ytimg.com/vi/q4VMCe9NDug/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "aljazeeraenglish",
       "name": "Al Jazeera English",
       "channelId": "UCNye-wNBqNL5ZzHSJj3l8Bg",
-      "live": true,
-      "videoId": "gCNeDWCI0vo",
-      "title": "🔴 Al Jazeera English | Live",
-      "thumbnail": "https://i.ytimg.com/vi/gCNeDWCI0vo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "dwnews",
       "name": "DW News",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
-      "live": true,
-      "videoId": "LuKwFajn37U",
-      "title": "DW News livestream | Headline news from around the world",
-      "thumbnail": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "france24-en",
       "name": "FRANCE 24 English",
       "channelId": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-      "live": true,
-      "videoId": "HvZt-nh9sGg",
-      "title": "FRANCE 24 English – LIVE – International Breaking News & Top stories - 24/7 stream",
-      "thumbnail": "https://i.ytimg.com/vi/HvZt-nh9sGg/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "bloomberg-tv",
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
-      "live": true,
-      "videoId": "QB5BNdBFujE",
-      "title": "Bloomberg Business News Live",
-      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cnbc",
       "name": "CNBC",
       "channelId": "UCvJJ_dzjViJCoLf5uKUTwoA",
-      "live": true,
-      "videoId": "9NyxcX3rhQs",
-      "title": "LIVE: CNBC Marathon - Documentaries and deep dives 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/9NyxcX3rhQs/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "PZBnnMFtrXI",
-      "title": "WATCH LIVE: Federal planning commission votes on Trump’s embattled DC construction projects",
-      "thumbnail": "https://i.ytimg.com/vi/PZBnnMFtrXI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -218,19 +173,13 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "eNyx8PbNepc",
-      "title": "LIVE: Dec. 31— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/eNyx8PbNepc/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
-      "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "channel4news",
@@ -242,19 +191,13 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": true,
-      "videoId": "JLNGGLCBQDM",
-      "title": "New Year's 2027: Fireworks and countdown celebrations from around the world | LIVE",
-      "thumbnail": "https://i.ytimg.com/vi/JLNGGLCBQDM/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "cna",
       "name": "CNA",
       "channelId": "UC83jt4dlz1Gjl58fzQrrKZg",
-      "live": true,
-      "videoId": "-PWMxjBgr0k",
-      "title": "CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows",
-      "thumbnail": "https://i.ytimg.com/vi/-PWMxjBgr0k/hqdefault.jpg"
+      "live": false
     }
   ],
   "health": {
@@ -264,7 +207,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-31T17:52:23.838Z",
+      "at": "2026-12-31T23:03:03.769Z",
       "checked": 33,
       "errors": 0
     }
