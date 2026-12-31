@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:53:42.059Z",
+  "generatedAt": "2026-12-31T10:07:11.047Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -92,7 +92,10 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "RpZD4Xo0kfs",
+      "title": "New Zealand New Year 2027: LIVE countdown and fireworks in Auckland",
+      "thumbnail": "https://i.ytimg.com/vi/RpZD4Xo0kfs/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -105,9 +108,9 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "Fa2nrFqehWQ",
-      "title": "LIVE: ABC News Live - Wednesday, December 30",
-      "thumbnail": "https://i.ytimg.com/vi/Fa2nrFqehWQ/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -115,7 +118,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "ql2DcH9hRqg",
-      "title": "LIVE: NBC News NOW - Dec. 30",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/ql2DcH9hRqg/hqdefault.jpg"
     },
     {
@@ -144,9 +147,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "KspsDySctA0",
+      "title": "Knighthoods for Lando Norris, Shirley Ballas and Wallace & Gromit creator | Mornings with Ridge",
+      "thumbnail": "https://i.ytimg.com/vi/KspsDySctA0/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -255,7 +258,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-31T02:53:42.059Z",
+      "at": "2026-12-31T10:07:11.047Z",
       "checked": 33,
       "errors": 0
     }
