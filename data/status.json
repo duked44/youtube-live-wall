@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:07:11.047Z",
+  "generatedAt": "2026-12-31T17:52:23.838Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -35,7 +35,10 @@
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": false
+      "live": true,
+      "videoId": "QbW2A2-xrHI",
+      "title": "Live: Countries Around the World Ring in New Years 2027",
+      "thumbnail": "https://i.ytimg.com/vi/QbW2A2-xrHI/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -48,9 +51,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "-NabWfv-VdA",
-      "title": "Watch BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
+      "videoId": "70ht1k5KLXE",
+      "title": "LIVE: Japan welcomes 2027 after 'incredible' Sydney celebrations | BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/70ht1k5KLXE/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -93,9 +96,9 @@
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
       "live": true,
-      "videoId": "RpZD4Xo0kfs",
-      "title": "New Zealand New Year 2027: LIVE countdown and fireworks in Auckland",
-      "thumbnail": "https://i.ytimg.com/vi/RpZD4Xo0kfs/hqdefault.jpg"
+      "videoId": "O26kPgFLiSU",
+      "title": "India New Year 2027: LIVE countdown and celebrations in Mumbai",
+      "thumbnail": "https://i.ytimg.com/vi/O26kPgFLiSU/hqdefault.jpg"
     },
     {
       "id": "reuters",
@@ -108,18 +111,18 @@
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "rUknNKg8M5M",
+      "title": "New Year's Eve Celebrations Around the World 2027",
+      "thumbnail": "https://i.ytimg.com/vi/rUknNKg8M5M/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "ql2DcH9hRqg",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/ql2DcH9hRqg/hqdefault.jpg"
+      "videoId": "C-An91uPF3g",
+      "title": "LIVE: NBC News NOW - Dec. 31",
+      "thumbnail": "https://i.ytimg.com/vi/C-An91uPF3g/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -147,9 +150,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "KspsDySctA0",
-      "title": "Knighthoods for Lando Norris, Shirley Ballas and Wallace & Gromit creator | Mornings with Ridge",
-      "thumbnail": "https://i.ytimg.com/vi/KspsDySctA0/hqdefault.jpg"
+      "videoId": "q4VMCe9NDug",
+      "title": "India rings in 2027 | Full New Year's fireworks coverage around the world",
+      "thumbnail": "https://i.ytimg.com/vi/q4VMCe9NDug/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -200,7 +203,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "PZBnnMFtrXI",
+      "title": "WATCH LIVE: Federal planning commission votes on Trump’s embattled DC construction projects",
+      "thumbnail": "https://i.ytimg.com/vi/PZBnnMFtrXI/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -213,9 +219,9 @@
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
       "live": true,
-      "videoId": "qrEpypk8qM4",
-      "title": "LIVE: Dec. 30— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/qrEpypk8qM4/hqdefault.jpg"
+      "videoId": "eNyx8PbNepc",
+      "title": "LIVE: Dec. 31— Breaking News & Top Headlines",
+      "thumbnail": "https://i.ytimg.com/vi/eNyx8PbNepc/hqdefault.jpg"
     },
     {
       "id": "guardiannews",
@@ -238,7 +244,7 @@
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
       "live": true,
       "videoId": "JLNGGLCBQDM",
-      "title": "New Year's 2027 fireworks and countdown celebrations around the world | LIVE",
+      "title": "New Year's 2027: Fireworks and countdown celebrations from around the world | LIVE",
       "thumbnail": "https://i.ytimg.com/vi/JLNGGLCBQDM/hqdefault.jpg"
     },
     {
@@ -258,7 +264,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-31T10:07:11.047Z",
+      "at": "2026-12-31T17:52:23.838Z",
       "checked": 33,
       "errors": 0
     }
