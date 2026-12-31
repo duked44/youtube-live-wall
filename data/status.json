@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:23:29.470Z",
+  "generatedAt": "2026-12-31T02:53:42.059Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -114,9 +114,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "SqO0I8_51YI",
+      "videoId": "ql2DcH9hRqg",
       "title": "LIVE: NBC News NOW - Dec. 30",
-      "thumbnail": "https://i.ytimg.com/vi/SqO0I8_51YI/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/ql2DcH9hRqg/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -144,9 +144,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "Ghi1nQsWBkU",
-      "title": "The Wrap | Wednesday 30 December 2026",
-      "thumbnail": "https://i.ytimg.com/vi/Ghi1nQsWBkU/hqdefault.jpg"
+      "videoId": "53SxFKpbKDE",
+      "title": "Watch Sky News live",
+      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -197,10 +197,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "wqPQnDh2_bo",
-      "title": "PBS News Hour live episode, Dec. 30, 2026",
-      "thumbnail": "https://i.ytimg.com/vi/wqPQnDh2_bo/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -236,7 +233,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "JLNGGLCBQDM",
+      "title": "New Year's 2027 fireworks and countdown celebrations around the world | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/JLNGGLCBQDM/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -255,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2026-12-30T22:23:29.470Z",
+      "at": "2026-12-31T02:53:42.059Z",
       "checked": 33,
       "errors": 0
     }
