@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:53:42.566Z",
+  "generatedAt": "2027-01-01T19:24:18.188Z",
   "channels": [
     {
       "id": "agendafreetv",
@@ -95,10 +95,7 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": true,
-      "videoId": "zUIwFHoFd3M",
-      "title": "LIVE: New Year’s Day 2027 parade in London",
-      "thumbnail": "https://i.ytimg.com/vi/zUIwFHoFd3M/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "reuters",
@@ -206,10 +203,7 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": true,
-      "videoId": "PZBnnMFtrXI",
-      "title": "WATCH LIVE: Federal planning commission votes on Trump’s embattled DC construction projects",
-      "thumbnail": "https://i.ytimg.com/vi/PZBnnMFtrXI/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "newsnation",
@@ -221,10 +215,7 @@
       "id": "scrippsnews",
       "name": "Scripps News",
       "channelId": "UCTln5ss6h6L_xNfMeujfPbg",
-      "live": true,
-      "videoId": "eNyx8PbNepc",
-      "title": "LIVE: Dec. 31— Breaking News & Top Headlines",
-      "thumbnail": "https://i.ytimg.com/vi/eNyx8PbNepc/hqdefault.jpg"
+      "live": false
     },
     {
       "id": "guardiannews",
@@ -264,7 +255,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2027-01-01T11:53:42.566Z",
+      "at": "2027-01-01T19:24:18.188Z",
       "checked": 33,
       "errors": 0
     }
