@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2027-01-02T07:24:35.390Z",
+  "generatedAt": "2027-01-02T14:44:37.522Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
       "live": true,
-      "videoId": "T1FieTmD590",
-      "title": "US & Israel Attack Iran - LIVE Breaking News War Coverage (Continued)",
-      "thumbnail": "https://i.ytimg.com/vi/T1FieTmD590/hqdefault.jpg"
+      "videoId": "JRQ1owP190Q",
+      "title": "Trump Press Conference on Attack on Iran - LIVE Breaking News Coverage & War Updates",
+      "thumbnail": "https://i.ytimg.com/vi/JRQ1owP190Q/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
@@ -16,7 +16,7 @@
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
       "videoId": "Lv-WmZ8wx10",
-      "title": "LIVE: Trump, Caine, Hegseth Hold Press Briefing After New U.S.-Israeli Strikes On Iran",
+      "title": "LIVE: Trump, Rubio, Hegseth, Caine Hold Press Briefing After New U.S.-Israeli Strikes On Iran",
       "thumbnail": "https://i.ytimg.com/vi/Lv-WmZ8wx10/hqdefault.jpg"
     },
     {
@@ -25,7 +25,7 @@
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
       "live": true,
       "videoId": "WTDA0tUcGaw",
-      "title": "News Conference on Strikes Against Iran",
+      "title": "News Conference on \"Massive and Devastating\" Strikes Against Iran",
       "thumbnail": "https://i.ytimg.com/vi/WTDA0tUcGaw/hqdefault.jpg"
     },
     {
@@ -33,15 +33,18 @@
       "name": "Fox News",
       "channelId": "UCXIJgqnII2ZOINSWNOGFThA",
       "live": true,
-      "videoId": "wcY4K5CNVx4",
-      "title": "WATCH LIVE: Fox News' All-American Christmas tree",
-      "thumbnail": "https://i.ytimg.com/vi/wcY4K5CNVx4/hqdefault.jpg"
+      "videoId": "nwc2E0qDtKQ",
+      "title": "WATCH LIVE: Trump addresses US-Israeli strikes on Iran",
+      "thumbnail": "https://i.ytimg.com/vi/nwc2E0qDtKQ/hqdefault.jpg"
     },
     {
       "id": "nypost",
       "name": "New York Post",
       "channelId": "UCrvhNP_lWuPIP6QZzJmM-bw",
-      "live": false
+      "live": true,
+      "videoId": "YNUI9oTWAR8",
+      "title": "Live: Trump Hosts Press Conference After Reports Tehran’s Supreme Leader is Dead",
+      "thumbnail": "https://i.ytimg.com/vi/YNUI9oTWAR8/hqdefault.jpg"
     },
     {
       "id": "livenowfromfox",
@@ -55,7 +58,7 @@
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
       "videoId": "zrwMJOMx7Ss",
-      "title": "US and Israel launch strikes on Iran | BBC News",
+      "title": "Trump speaking after US-Israeli strikes on Iran | BBC News",
       "thumbnail": "https://i.ytimg.com/vi/zrwMJOMx7Ss/hqdefault.jpg"
     },
     {
@@ -108,60 +111,63 @@
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "otAPDJ92PIU",
-      "title": "LIVE: Airspace over Iran after US, Israel strikes airstrikes",
-      "thumbnail": "https://i.ytimg.com/vi/otAPDJ92PIU/hqdefault.jpg"
+      "videoId": "agJehJQA00Q",
+      "title": "LIVE: President Trump speaks after US, Israel reignite Iran war",
+      "thumbnail": "https://i.ytimg.com/vi/agJehJQA00Q/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "KQhNZQ_Uag8",
-      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
+      "videoId": "Xo2RwYfEY94",
+      "title": "LIVE: President Trump speaks after launching new strikes against Iran l ABC News Special Report",
+      "thumbnail": "https://i.ytimg.com/vi/Xo2RwYfEY94/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "5c2jgEqDPAc",
-      "title": "LIVE: NBC News NOW",
-      "thumbnail": "https://i.ytimg.com/vi/5c2jgEqDPAc/hqdefault.jpg"
+      "videoId": "e3rqkMDI0NY",
+      "title": "LIVE: Trump holds press conference following U.S. and Israeli strikes on Iran | NBC News",
+      "thumbnail": "https://i.ytimg.com/vi/e3rqkMDI0NY/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
       "name": "CBS News",
       "channelId": "UC8p1vwvWtl6T73JiExfWs1g",
       "live": true,
-      "videoId": "Zer9D1ps94M",
-      "title": "Watch live: Swearing-in of the 120th Congress",
-      "thumbnail": "https://i.ytimg.com/vi/Zer9D1ps94M/hqdefault.jpg"
+      "videoId": "6hM2WJnt6SU",
+      "title": "Watch Live: Trump holds news conference after U.S., Israel airstrikes on Iran",
+      "thumbnail": "https://i.ytimg.com/vi/6hM2WJnt6SU/hqdefault.jpg"
     },
     {
       "id": "cnn",
       "name": "CNN",
       "channelId": "UCupvZG-5ko_eiXAupbDfxWw",
       "live": true,
-      "videoId": "yD2DZt0lq24",
-      "title": "Stream the best of CNN Originals 24/7",
-      "thumbnail": "https://i.ytimg.com/vi/yD2DZt0lq24/hqdefault.jpg"
+      "videoId": "1jCQRfqKsxM",
+      "title": "Live: Trump addresses major US & Israeli attacks on Iran",
+      "thumbnail": "https://i.ytimg.com/vi/1jCQRfqKsxM/hqdefault.jpg"
     },
     {
       "id": "msnow",
       "name": "MS NOW",
       "channelId": "UCaXkIU1QidjPwiAYu6GcHjg",
-      "live": false
+      "live": true,
+      "videoId": "ntlKdKbKr_M",
+      "title": "LIVE: Trump holds news conference hours after U.S. launches strikes on Iran",
+      "thumbnail": "https://i.ytimg.com/vi/ntlKdKbKr_M/hqdefault.jpg"
     },
     {
       "id": "skynews",
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "p88oZ2-0AOk",
-      "title": "US and Israel strike Iran | Live coverage and analysis",
-      "thumbnail": "https://i.ytimg.com/vi/p88oZ2-0AOk/hqdefault.jpg"
+      "videoId": "VzNIqxGsUUM",
+      "title": "Trump says latest Iran strikes 'dwarfed' Operation Epic Fury",
+      "thumbnail": "https://i.ytimg.com/vi/VzNIqxGsUUM/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -177,9 +183,9 @@
       "name": "DW News",
       "channelId": "UCknLrEdhRCp1aegoMqRaCZg",
       "live": true,
-      "videoId": "LuKwFajn37U",
-      "title": "DW News livestream | Headline news from around the world",
-      "thumbnail": "https://i.ytimg.com/vi/LuKwFajn37U/hqdefault.jpg"
+      "videoId": "xerESP7EOq8",
+      "title": "LIVE: Trump, other US officials discuss latest military action against Iran | DW News",
+      "thumbnail": "https://i.ytimg.com/vi/xerESP7EOq8/hqdefault.jpg"
     },
     {
       "id": "france24-en",
@@ -195,9 +201,9 @@
       "name": "Bloomberg Television",
       "channelId": "UCIALMKvObZNtJ6AmdCLP7Lg",
       "live": true,
-      "videoId": "QB5BNdBFujE",
-      "title": "Bloomberg Business News Live",
-      "thumbnail": "https://i.ytimg.com/vi/QB5BNdBFujE/hqdefault.jpg"
+      "videoId": "PoJqCjDVz9s",
+      "title": "New Attacks in Iran Reignite Conflict | Live Coverage from Bloomberg This Weekend: Jan 2, 2027",
+      "thumbnail": "https://i.ytimg.com/vi/PoJqCjDVz9s/hqdefault.jpg"
     },
     {
       "id": "cnbc",
@@ -221,7 +227,10 @@
       "id": "newsnation",
       "name": "NewsNation",
       "channelId": "UCCjG8NtOig0USdrT5D1FpxQ",
-      "live": false
+      "live": true,
+      "videoId": "04Dcv-bm1D8",
+      "title": "LIVE: President Trump speaks after US strikes in Iran",
+      "thumbnail": "https://i.ytimg.com/vi/04Dcv-bm1D8/hqdefault.jpg"
     },
     {
       "id": "scrippsnews",
@@ -234,9 +243,9 @@
       "name": "Guardian News",
       "channelId": "UCIRYBXDze5krPDzAEOxFGVA",
       "live": true,
-      "videoId": "0EUeHpg3VdM",
-      "title": "Cop31 plenary continues following repeated delays - watch live",
-      "thumbnail": "https://i.ytimg.com/vi/0EUeHpg3VdM/hqdefault.jpg"
+      "videoId": "V_fTZDFM8s8",
+      "title": "Trump holds Mar-a-Lago news conference with top national security officials - watch live",
+      "thumbnail": "https://i.ytimg.com/vi/V_fTZDFM8s8/hqdefault.jpg"
     },
     {
       "id": "channel4news",
@@ -248,7 +257,10 @@
       "id": "globalnews",
       "name": "Global News",
       "channelId": "UChLtXXpo4Ge1ReTEboVvTDg",
-      "live": false
+      "live": true,
+      "videoId": "Cl_zhJsssyk",
+      "title": "Trump holds news conference after US, Israel launched joint strikes on Iran | LIVE",
+      "thumbnail": "https://i.ytimg.com/vi/Cl_zhJsssyk/hqdefault.jpg"
     },
     {
       "id": "cna",
@@ -267,7 +279,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2027-01-02T07:24:35.390Z",
+      "at": "2027-01-02T14:44:37.522Z",
       "checked": 33,
       "errors": 0
     }
