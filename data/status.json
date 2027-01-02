@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2027-01-02T00:52:24.744Z",
+  "generatedAt": "2027-01-02T07:24:35.390Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
       "live": true,
-      "videoId": "FPO1RUkYWp0",
-      "title": "U.S. and Israel Attack Iran  - LIVE Breaking News Coverage",
-      "thumbnail": "https://i.ytimg.com/vi/FPO1RUkYWp0/hqdefault.jpg"
+      "videoId": "T1FieTmD590",
+      "title": "US & Israel Attack Iran - LIVE Breaking News War Coverage (Continued)",
+      "thumbnail": "https://i.ytimg.com/vi/T1FieTmD590/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "GQqLuMfBjlg",
-      "title": "LIVE LOOK: Missiles Rain Down On Tel Aviv Following U.S.-Israeli Strikes On Iran",
-      "thumbnail": "https://i.ytimg.com/vi/GQqLuMfBjlg/hqdefault.jpg"
+      "videoId": "Lv-WmZ8wx10",
+      "title": "LIVE: Trump, Caine, Hegseth Hold Press Briefing After New U.S.-Israeli Strikes On Iran",
+      "thumbnail": "https://i.ytimg.com/vi/Lv-WmZ8wx10/hqdefault.jpg"
     },
     {
       "id": "cspan",
       "name": "C-SPAN",
       "channelId": "UCb--64Gl51jIEVE-GLDAVTg",
       "live": true,
-      "videoId": "d75ORkJ_i8I",
-      "title": "Opening Day of 120th Congress - U.S. House of Representatives",
-      "thumbnail": "https://i.ytimg.com/vi/d75ORkJ_i8I/hqdefault.jpg"
+      "videoId": "WTDA0tUcGaw",
+      "title": "News Conference on Strikes Against Iran",
+      "thumbnail": "https://i.ytimg.com/vi/WTDA0tUcGaw/hqdefault.jpg"
     },
     {
       "id": "foxnews",
@@ -108,18 +108,18 @@
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
       "live": true,
-      "videoId": "i7XzSzTv9Uc",
-      "title": "LIVE: View of Jerusalem after Trump says US struck Iran",
-      "thumbnail": "https://i.ytimg.com/vi/i7XzSzTv9Uc/hqdefault.jpg"
+      "videoId": "otAPDJ92PIU",
+      "title": "LIVE: Airspace over Iran after US, Israel strikes airstrikes",
+      "thumbnail": "https://i.ytimg.com/vi/otAPDJ92PIU/hqdefault.jpg"
     },
     {
       "id": "abcnews",
       "name": "ABC News",
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
-      "videoId": "5rQo_x8nbew",
-      "title": "BREAKING: U.S. strikes Iran, Trump confirms",
-      "thumbnail": "https://i.ytimg.com/vi/5rQo_x8nbew/hqdefault.jpg"
+      "videoId": "KQhNZQ_Uag8",
+      "title": "LIVE: ABC News Live - 24/7 news, context and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/KQhNZQ_Uag8/hqdefault.jpg"
     },
     {
       "id": "nbcnews",
@@ -127,7 +127,7 @@
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
       "videoId": "5c2jgEqDPAc",
-      "title": "BREAKING: U.S. and Israel launch multiple strikes across Iran | NBC News NOW",
+      "title": "LIVE: NBC News NOW",
       "thumbnail": "https://i.ytimg.com/vi/5c2jgEqDPAc/hqdefault.jpg"
     },
     {
@@ -160,7 +160,7 @@
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
       "videoId": "p88oZ2-0AOk",
-      "title": "US strikes Iran | Live coverage and analysis",
+      "title": "US and Israel strike Iran | Live coverage and analysis",
       "thumbnail": "https://i.ytimg.com/vi/p88oZ2-0AOk/hqdefault.jpg"
     },
     {
@@ -212,7 +212,10 @@
       "id": "pbsnewshour",
       "name": "PBS NewsHour",
       "channelId": "UC6ZFN9Tx6xh-skXCuRHCDpQ",
-      "live": false
+      "live": true,
+      "videoId": "IoTF7X_VI_Y",
+      "title": "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran",
+      "thumbnail": "https://i.ytimg.com/vi/IoTF7X_VI_Y/hqdefault.jpg"
     },
     {
       "id": "newsnation",
@@ -264,7 +267,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2027-01-02T00:52:24.744Z",
+      "at": "2027-01-02T07:24:35.390Z",
       "checked": 33,
       "errors": 0
     }
