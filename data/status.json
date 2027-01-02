@@ -1,20 +1,23 @@
 {
-  "generatedAt": "2027-01-01T19:24:18.188Z",
+  "generatedAt": "2027-01-02T00:52:24.744Z",
   "channels": [
     {
       "id": "agendafreetv",
       "name": "Agenda-Free TV",
       "channelId": "UCshCsg1YVKli8yBai-wa78w",
-      "live": false
+      "live": true,
+      "videoId": "FPO1RUkYWp0",
+      "title": "U.S. and Israel Attack Iran  - LIVE Breaking News Coverage",
+      "thumbnail": "https://i.ytimg.com/vi/FPO1RUkYWp0/hqdefault.jpg"
     },
     {
       "id": "forbesbreakingnews",
       "name": "Forbes Breaking News",
       "channelId": "UCg40OxZ1GYh3u3jBntB6DLg",
       "live": true,
-      "videoId": "Chnk-Uo4Q6g",
-      "title": "LIVE: New Democratic-Controlled Senate Kicks Off With Members Being Sworn In To Office By JD Vance",
-      "thumbnail": "https://i.ytimg.com/vi/Chnk-Uo4Q6g/hqdefault.jpg"
+      "videoId": "GQqLuMfBjlg",
+      "title": "LIVE LOOK: Missiles Rain Down On Tel Aviv Following U.S.-Israeli Strikes On Iran",
+      "thumbnail": "https://i.ytimg.com/vi/GQqLuMfBjlg/hqdefault.jpg"
     },
     {
       "id": "cspan",
@@ -51,9 +54,9 @@
       "name": "BBC News",
       "channelId": "UC16niRr50-MSBwiO3YDb3RA",
       "live": true,
-      "videoId": "-NabWfv-VdA",
-      "title": "Watch BBC News",
-      "thumbnail": "https://i.ytimg.com/vi/-NabWfv-VdA/hqdefault.jpg"
+      "videoId": "zrwMJOMx7Ss",
+      "title": "US and Israel launch strikes on Iran | BBC News",
+      "thumbnail": "https://i.ytimg.com/vi/zrwMJOMx7Ss/hqdefault.jpg"
     },
     {
       "id": "dailywire",
@@ -95,13 +98,19 @@
       "id": "associatedpress",
       "name": "Associated Press",
       "channelId": "UC52X5wxOL_s5yw0dQk7NtgA",
-      "live": false
+      "live": true,
+      "videoId": "-vovYS3zslU",
+      "title": "LIVE: Jerusalem skyline as US and Israel launch joint campaign against Iran",
+      "thumbnail": "https://i.ytimg.com/vi/-vovYS3zslU/hqdefault.jpg"
     },
     {
       "id": "reuters",
       "name": "Reuters",
       "channelId": "UChqUTb7kYRX8-EiaN3XFrSQ",
-      "live": false
+      "live": true,
+      "videoId": "i7XzSzTv9Uc",
+      "title": "LIVE: View of Jerusalem after Trump says US struck Iran",
+      "thumbnail": "https://i.ytimg.com/vi/i7XzSzTv9Uc/hqdefault.jpg"
     },
     {
       "id": "abcnews",
@@ -109,7 +118,7 @@
       "channelId": "UCBi2mrWuNuyYy4gbM6fU18Q",
       "live": true,
       "videoId": "5rQo_x8nbew",
-      "title": "LIVE: ABC News Live - Friday, January 1",
+      "title": "BREAKING: U.S. strikes Iran, Trump confirms",
       "thumbnail": "https://i.ytimg.com/vi/5rQo_x8nbew/hqdefault.jpg"
     },
     {
@@ -117,9 +126,9 @@
       "name": "NBC News",
       "channelId": "UCeY0bbntWzzVIaj2z3QigXg",
       "live": true,
-      "videoId": "UnziRR1jGk8",
-      "title": "LIVE: NBC News NOW - Jan. 1",
-      "thumbnail": "https://i.ytimg.com/vi/UnziRR1jGk8/hqdefault.jpg"
+      "videoId": "5c2jgEqDPAc",
+      "title": "BREAKING: U.S. and Israel launch multiple strikes across Iran | NBC News NOW",
+      "thumbnail": "https://i.ytimg.com/vi/5c2jgEqDPAc/hqdefault.jpg"
     },
     {
       "id": "cbsnews",
@@ -150,9 +159,9 @@
       "name": "Sky News",
       "channelId": "UCoMdktPbSTixAyNGwb-UYkQ",
       "live": true,
-      "videoId": "53SxFKpbKDE",
-      "title": "Watch Sky News live",
-      "thumbnail": "https://i.ytimg.com/vi/53SxFKpbKDE/hqdefault.jpg"
+      "videoId": "p88oZ2-0AOk",
+      "title": "US strikes Iran | Live coverage and analysis",
+      "thumbnail": "https://i.ytimg.com/vi/p88oZ2-0AOk/hqdefault.jpg"
     },
     {
       "id": "aljazeeraenglish",
@@ -255,7 +264,7 @@
       "errors": 0
     },
     "lastRun": {
-      "at": "2027-01-01T19:24:18.188Z",
+      "at": "2027-01-02T00:52:24.744Z",
       "checked": 33,
       "errors": 0
     }
